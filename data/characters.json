@@ -4,14 +4,14 @@
     "kind": "characters",
     "title": "アリサエマ",
     "field": "common",
-    "version": "未確認",
+    "version": "A01〜A72",
     "characterId": null,
     "status": [],
     "createdAt": "2027-01-02",
     "updatedAt": "2027-01-02",
     "researchDate": "未確認",
-    "result": "未確認",
-    "summary": "頭骨のガイドを固定し、3D毛束の長さを保って曲げる・毛束の形状と色を別の尺度で比較する・2Dの顔に3D頭骨と独立した毛束を重ねる・前髪の限定変位で2D下地の露出を検出する ほか",
+    "result": "三面図を起点に目、耳、唇、毛束を独立。A66を対照に残し、A72を上半身の比較基準とした。",
+    "summary": "一枚絵と九面図から三面図を再設計。頬、耳、口、前髪の分離を経て、A66を対照にA72で頭骨と髪を独立させた。上半身の研究を優先。",
     "priority": "未確認",
     "metricIds": [],
     "relatedResearchIds": [
@@ -93,6 +93,7 @@
       "L2-A72"
     ],
     "paths": [
+      "docs/live2d/cases/arisaema.md",
       "docs/common/experiments/README.md",
       "docs/live2d/characters/README.md"
     ],
@@ -101,8 +102,14 @@
       "common",
       "live2d"
     ],
-    "pending": [],
-    "recheck": [],
+    "pending": [
+      "初回描画差の再現。",
+      "上半身と蛇身の再統合。"
+    ],
+    "recheck": [
+      "本人左45°上15°の眉。",
+      "頭骨を固定し、斜め下で投影長と3Dの長さを別々に検査。"
+    ],
     "sourceIds": [],
     "aliases": [
       "アリサエマ・トリフィラム"
@@ -117,14 +124,14 @@
     "kind": "characters",
     "title": "メイメイ",
     "field": "common",
-    "version": "未確認",
+    "version": "無印〜M68",
     "characterId": null,
     "status": [],
     "createdAt": "2027-01-02",
     "updatedAt": "2027-01-02",
     "researchDate": "未確認",
-    "result": "未確認",
-    "summary": "VRMの幅変化で2Dの頬が早く縮む原因を探る・奥の目の短縮と遮蔽を分ける・3D投影差と2D形状キーを格子で接続する・顎影と首のなじみの設定 ほか",
+    "result": "M24で左右展開の起点を作り、M54で上半身の人の評価を得た。全身の演技はM55から別検証。",
+    "summary": "正面からの変形とVRM参照を経て、M24で本人左45°を再構成。M54で上半身のカメラ追従、M55以降は全身の関節、袖、手と跳躍を検証。",
     "priority": "未確認",
     "metricIds": [],
     "relatedResearchIds": [
@@ -204,6 +211,7 @@
       "P2D-AUDIT-MEIMEI"
     ],
     "paths": [
+      "docs/live2d/cases/meimei.md",
       "docs/common/experiments/README.md",
       "docs/live2d/characters/README.md"
     ],
@@ -212,8 +220,13 @@
       "common",
       "live2d"
     ],
-    "pending": [],
-    "recheck": [],
+    "pending": [
+      "M67で保留した掌と甲の判別。"
+    ],
+    "recheck": [
+      "本人右の耳前の補正を見送った条件。",
+      "M54の疑似入力と実カメラの差。"
+    ],
     "sourceIds": [],
     "aliases": [],
     "fields": [

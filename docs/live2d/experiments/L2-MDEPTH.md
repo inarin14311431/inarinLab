@@ -80,3 +80,5 @@ D12のlowerDepthは1.2、D14は1.4。D14_E52にchinShadow 0.5が追加された�
 記録なし
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　分割PSDを動かすと、顎の下の線が目立つ](../cases/meimei.md#mei-01) · [2人の比較](../cases/README.md)

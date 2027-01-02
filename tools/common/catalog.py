@@ -110,6 +110,169 @@ def sources(x,ids):
 def urls(x):
     return ' · '.join(f'[{urlsplit(u).netloc} {i}]({u})' for i,u in enumerate(x['urls'],1)) or '記録なし'
 
+CASE_ROOT = 'docs/live2d/cases/'
+CASE_INDEX = CASE_ROOT+'README.md'
+
+
+def validate_cases(study, ids):
+    """章は既存の研究に対する索引。指標値と結果は元の台帳から読む。"""
+    schema = load('live2d/cases.schema')
+    Draft202012Validator.check_schema(schema)
+    validator = Draft202012Validator(schema, format_checker=FormatChecker())
+    err = next(validator.iter_errors(study), None)
+    if err:
+        raise ValueError(f'制作事例{list(err.path)} {err.message[:250]}')
+    require(not BAD.search(json.dumps(study, ensure_ascii=False)), '制作事例の公開範囲')
+    cases = study['cases']
+    for field in ('id', 'characterId', 'slug'):
+        require(len({c[field] for c in cases}) == len(cases), '制作事例の重複 '+field)
+    owners, chapters = {}, {}
+    for case in cases:
+        cid = case['characterId']
+        require(ids.get(cid, {}).get('kind') == 'characters', '人物 '+cid)
+        require(CASE_ROOT+case['slug']+'.md' in ids[cid]['paths'], '事例パス '+cid)
+        for key in case['issueIds']:
+            require(ids.get(key, {}).get('kind') == 'issues', '課題 '+key)
+        for chapter in case['chapters']:
+            name = chapter['id']
+            require(name.startswith(case['id']+'-') and name not in chapters, '章ID '+name)
+            chapters[name] = cid
+            for key in chapter['researchIds']:
+                require(key in ids[cid]['relatedResearchIds'], '研究と人物の不一致 '+key)
+                require(key not in owners, '章への二重登録 '+key)
+                owners[key] = name
+            for obs in chapter['observations']:
+                rid, sid = obs['researchId'], obs['sourceId']
+                require(rid in chapter['researchIds'] and sid in ids[rid]['sourceIds']
+                        and rid in ids[sid]['relatedResearchIds'], '制作時の所見の出典 '+rid)
+            for key in chapter['metricIds']:
+                require(ids.get(key, {}).get('experimentId') in chapter['researchIds'], '章の指標 '+key)
+        for key in ids[cid]['relatedResearchIds']:
+            if ids[key]['createdAt'] <= study['asOf']:
+                require(key in owners, '事例から欠落 '+key)
+    for row in study['comparisons']:
+        require([chapters.get(e['chapterId']) for e in row['examples']] ==
+                [c['characterId'] for c in cases], '比較の章と人物 '+row['topic'])
+    for row in study['measurements']:
+        keys = row['metricIds']
+        for key in keys:
+            require(ids.get(key, {}).get('experimentId') in owners, '比較の指標 '+key)
+        require(len({(ids[k]['experimentId'], ids[k]['unit']) for k in keys}) == 1,
+                '測定系列・単位の不一致 '+row['title'])
+    return owners
+
+
+def render_cases(study, ids, save):
+    owners = validate_cases(study, ids)
+    cases = study['cases']
+    pages = {c['characterId']: CASE_ROOT+c['slug']+'.md' for c in cases}
+    nav = {a['id']: (pages[c['characterId']]+'#'+a['id'].lower(), a)
+           for c in cases for a in c['chapters']}
+
+    def chapter_link(path, key, label):
+        return ref(path, nav[key][0], label)
+
+    def experiment_link(path, key):
+        return ref(path, target(ids[key]), key)
+
+    def measure(m):
+        return str(m['value'])+' '+m['unit']
+
+    home = CASE_INDEX
+    intro = ['# メイメイとアリサエマの制作記録',
+             '[高可動2D](../README.md) · [総合索引](../../../INDEX.md) · '
+             '[事例データ](../../../data/live2d/cases.json) · [課題一覧](../../ISSUES.md)',
+             '横顔の違和感をどう直すか。メイメイでは斜めの原画を先に決めると顔立ちが安定した。'
+             'アリサエマでは三面図を作り直した後も、頭を下げると後ろ髪の外形が崩れた。'
+             'どこまで効いて、何が残ったかを、制作時の所見と測定条件からたどる。']
+    for case in cases:
+        cid = case['characterId']
+        path = pages[cid]
+        name = ids[cid]['title']
+        chapters = case['chapters']
+        records = [ids[k] for a in chapters for k in a['researchIds']]
+        metrics = sum(len(x['metricIds']) for x in records)
+        sources = {k for x in records for k in x['sourceIds']}
+        common = sum(x['field']=='common' for x in records)
+        counts = (f'{len(chapters)}章 · 関連記録 {len(records)}件（共通技術 {common}件を含む） · '
+                  f'数値 {metrics}項目 · 参照資料 {len(sources)}件')
+        intro += ['## '+ref(home, path, name+'　'+case['title']), counts, case['summary'], case['baseline']]
+        lines = ['# '+name+'　'+case['title'],
+                 '[2人の比較](README.md) · [版別一覧](../characters/README.md) · [総合索引](../../../INDEX.md)',
+                 counts, case['summary'], '**現在の比較基準**　'+case['baseline'],
+                 '## 症状から探す',
+                 table(['版', '部位・工程', '当時の課題と転機'], [
+                     [a['versions'], a['area'], chapter_link(path,a['id'],a['title'])] for a in chapters]),
+                 '各章の「次の確認」は再試験の提案。数値は当時の記録と保存値の再集計から抜粋した。'
+                 '元の研究IDを開くと、検証状態、全指標、資料名、当時の未解決点を確認できる。'
+                 '画面の左右、本人の左右、計測ファイルの符号に注意する。']
+        for a in chapters:
+            lines += ['<a id="'+a['id'].lower()+'"></a>',
+                      '## '+a['versions']+'　'+a['title'],
+                      '**症状**　'+a['problem'], '**変更**　'+a['change'], '**分かったこと**　'+a['finding']]
+            if a['observations']:
+                lines += ['**制作時に人が見た印象（要約）**', '\n'.join(
+                    '- '+experiment_link(path,item['researchId'])+'　'+item['note']
+                    for item in a['observations'])]
+            if a['metricIds']:
+                lines += [table(['記録', '指標', '値', '測定条件'], [
+                    [experiment_link(path,m['experimentId']),m['title'],measure(m),m['condition']]
+                    for m in (ids[k] for k in a['metricIds'])])]
+            lines += ['**次の確認**　'+a['recheck'],
+                      '**版別の記録**　'+' · '.join(experiment_link(path,k) for k in a['researchIds'])]
+        decisions = [x for x in records if x['decision'] not in MISSING]
+        if decisions:
+            lines += ['## 採否と保留の履歴',
+                      '判断が残る記録を抜粋。部分的に見送った補正と、その版全体の扱いを区別する。',
+                      table(['版別記録', '判断と適用範囲'], [
+                          [experiment_link(path,x['id']), x['decision']] for x in decisions])]
+        missing = [experiment_link(path,x['id']) for x in records if x['result'] in MISSING]
+        if missing:
+            lines += ['## 結果を確認できなかった記録',
+                      '実装や手順の記録はあるが、当該版単独の結果を確認できていない。後続版の結果を遡って適用しない。',
+                      ' · '.join(missing)]
+
+        lines += ['## 続きの検証', '[課題一覧](../../ISSUES.md)から、この事例に関係する項目を抜粋。',
+                  table(['課題', '次の比較'], [
+                      [k+'　'+ids[k]['title'], ids[k]['next']] for k in case['issueIds']])]
+        newer = [k for k in ids[cid]['relatedResearchIds'] if k not in owners]
+        if newer:
+            lines += ['## 整理後に追加された記録', word([experiment_link(path,k) for k in newer])]
+        save(path, lines)
+
+    comparisons = []
+    for row in study['comparisons']:
+        examples = [chapter_link(home,e['chapterId'],e['note']) for e in row['examples']]
+        comparisons.append([row['topic'], *examples, row['test']])
+    numbers = []
+    for row in study['measurements']:
+        ms = [ids[k] for k in row['metricIds']]
+        key = ms[0]['experimentId']
+        numbers.append([experiment_link(home,key), row['versions'],
+                        chapter_link(home,owners[key],row['title']),
+                        ' → '.join(measure(m) for m in ms), row['note']])
+    intro += ['## 同じ症状で、どこを変えたか',
+              'それぞれの説明から該当する章へ移動できる。右端は次のキャラクターでの確認案。',
+              table(['症状・工程', *[ids[c['characterId']]['title'] for c in cases], '次の確認'], comparisons),
+              '## 数値で追える変化',
+              '各行で測定条件をそろえて比較した。指標名から解説へ、左端の出典から元の測定条件へ移動できる。',
+              table(['出典', '比較順', '指標', '保存値・集計値', '条件と限界'], numbers),
+              '## 次のモデルで最初に試すこと',
+              '1. 正面と左右45°を同じ縮尺で並べる。髪を外し、頬・奥の目・耳の位置が単体で成立するか確かめる。\n'
+              '2. 揺れと上体追従を止め、水平の往復、左右端での頷き、斜め下から正面への復帰を録る。'
+              '補正に使わなかった中間角と、最も崩れた姿勢も保存する。\n'
+              '3. 下地、毛束、髪飾り、影、揺れを順に戻す。輪郭の変化と、同じ線が連続して見えるかを別に記録する。\n'
+              '4. 初回表示と再描画を分け、等速で見ても手や表情の意図が伝わるかを人に確認する。'
+              '本人基準の左右、画面側、解像度、比較版、適用を見送った補正を残す。',
+              '## 集計の範囲',
+              study['asOf']+'時点。2Dと共通技術の関連記録を人物ごとに一度ずつ集計した。'
+              '同じ出典IDを複数の版で参照しても、資料数には人物ごとに1件と数えた。数値には比較対象のVRM、別条件、'
+              '同じ試験の丸めの異なる記載が含まれるため、独立した試験の回数とは区別する。'
+              '今回の整理は制作時の所見・手順・保存データに基づく。全版の再実行は行っていない。']
+    save(home, intro)
+    return pages, {key: (nav[a][0], nav[a][1]['title']) for key,a in owners.items()}
+
+
 def render(db,ids):
     out = {}
     def save(path,lines):
@@ -123,6 +286,7 @@ def render(db,ids):
     def entry(x):
         return [link(x['id']),x['version'],character(x),x['title'],word(x['status'])]
     head=['研究ID','版','対象','テーマ','分類']
+    pages,case_nav=render_cases(load('live2d/cases'),ids,save)
     experiments=db['experiments']
     for x in experiments:
         path=target(x)
@@ -143,6 +307,9 @@ def render(db,ids):
             lines+=['再確認項目　'+word(x['recheck'])]
         lines+=['## 参考資料・出典','\n'.join('- '+ids[k]['title']+'（'+ids[k]['access']+'）' for k in x['sourceIds']) or '記録なし',
                 '## 関連ファイル・コミット',urls(x),ref(path,'INDEX.md','総合索引')+' · [分野の実験一覧](README.md)']
+        if x['id'] in case_nav:
+            dest,title=case_nav[x['id']]
+            lines += [ref(path,dest,'制作の経緯　'+title)+' · '+ref(path,CASE_INDEX,'2人の比較')]
         save(path,lines)
     for f,caption in FIELDS.items():
         subset=[x for x in experiments if x['field']==f]
@@ -161,7 +328,10 @@ def render(db,ids):
             rows=[ids[k] for k in c['relatedResearchIds'] if ids[k]['field']==f]
             if not rows:
                 continue
-            lines+=['## '+c['title'],table(['版','記録','変更','当時の結果・制約'],[
+            lines+=['## '+c['title']]
+            if c['id'] in pages:
+                lines+=[ref(path,pages[c['id']],'制作の経緯と版別の測定条件')]
+            lines+=[table(['版','記録','変更','当時の結果・制約'],[
                 [x['version'],link(x['id']),x['title'],x['result'] if x['result'] not in MISSING else x['implementation']] for x in rows])]
         save(path,lines)
     path='docs/live2d/engine/SERIES.md'
@@ -202,6 +372,8 @@ def render(db,ids):
            f"研究・実装記録 {len(experiments)} 件のうち、実測結果または検証済みの分類で結果本文があるものは {len(tested)} 件。数値は {len(db['metrics'])} 項目。キャラクター {len(db['characters'])} 件、優先課題 {len(db['issues'])} 件。",
            f"出典 {len(collected)} 件（公開 {sum(r['access']=='公開' for r in collected)} 件、名称・要約のみ {sum(r['access']=='参照のみ' for r in collected)} 件）。未収集台帳 {len(db['references'])-len(collected)} 件は別。手引き {len(db['manuals'])} 件は出典と重複するので加算しない。",
            '[収集範囲・件数の定義](docs/INVENTORY.md) · [手引き](docs/MANUALS.md) · [参考資料](docs/REFERENCES.md) · [定期調査](docs/research/INDEX.md) · [旧結論と再試験](archive/README.md) · [JSONの使い方](data/README.md)',
+           '## 高可動2Dの制作事例',
+           ref(path,CASE_INDEX,'2人の症状別比較')+' · '+' · '.join(ref(path,p,ids[k]['title']) for k,p in pages.items()),
            '## 主要な検証',
            '[G・H・Eの系列順](docs/live2d/engine/SERIES.md) · [PSD再監査](docs/common/evaluation/psd-audit.md) · [公開前の参照検査](docs/LINKS.md)',
            ' · '.join(link(k) for k in ['L2-MUL-H03','L2-E10','L2-M68','L2-S26','L2-A72','TSU-96','SHI-01','PUL-FACE','X-STRAND'] if k in ids),

@@ -87,7 +87,11 @@
     "relatedResearchIds": [
       "L2-E10",
       "L2-E41",
-      "COM-FACE"
+      "COM-FACE",
+      "L2-A14",
+      "L2-A15",
+      "L2-M20",
+      "L2-M24"
     ],
     "paths": [
       "docs/ISSUES.md"
@@ -121,7 +125,9 @@
     "metricIds": [],
     "relatedResearchIds": [
       "L2-A71",
-      "L2-A72"
+      "L2-A72",
+      "X-ANCHOR",
+      "X-REVEAL"
     ],
     "paths": [
       "docs/ISSUES.md"
@@ -365,7 +371,12 @@
     "relatedResearchIds": [
       "L2-S24",
       "L2-A72",
-      "X-REVEAL"
+      "X-REVEAL",
+      "L2-M46",
+      "L2-M50",
+      "L2-A59",
+      "L2-A65",
+      "L2-A66"
     ],
     "paths": [
       "docs/ISSUES.md"
@@ -373,12 +384,12 @@
     "urls": [],
     "tags": [],
     "pending": [
-      "揺れの入切で左右45°を頷かせ、側頭部と額に同じ検査窓を置く。"
+      "左右45°で頷き、側頭部と額に同じ検査窓を置く。固定頭骨、飾りなしの外形、毛束の中心線と投影長を別々に記録。正面近くも調べ、揺れと肩接触の有無を比べる。"
     ],
     "recheck": [],
     "sourceIds": [],
     "scope": "描画",
-    "next": "揺れの入切で左右45°を頷かせ、側頭部と額に同じ検査窓を置く。"
+    "next": "左右45°で頷き、側頭部と額に同じ検査窓を置く。固定頭骨、飾りなしの外形、毛束の中心線と投影長を別々に記録。正面近くも調べ、揺れと肩接触の有無を比べる。"
   },
   {
     "id": "ISS-06",
@@ -469,7 +480,9 @@
     "metricIds": [],
     "relatedResearchIds": [
       "L2-M66",
-      "L2-M67"
+      "L2-M67",
+      "L2-M56AB",
+      "L2-M61"
     ],
     "paths": [
       "docs/ISSUES.md"

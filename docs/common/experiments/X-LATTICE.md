@@ -88,3 +88,5 @@ PSD84層、基本面OBJ、テクスチャを保持。顎基準と肌の可視下
 [github.com 1](https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/meimei-lab/README.md)
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　横を向くと頬が細く、奥の目は大きい](../../live2d/cases/meimei.md#mei-02) · [2人の比較](../../live2d/cases/README.md)

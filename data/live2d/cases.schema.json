@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Live2D 制作事例の章・比較・参照",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "asOf",
+    "cases",
+    "comparisons",
+    "measurements"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "characterId",
+          "slug",
+          "title",
+          "summary",
+          "baseline",
+          "issueIds",
+          "chapters"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+$"
+          },
+          "characterId": {
+            "type": "string",
+            "pattern": "^CH-[A-Z0-9-]+$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "baseline": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "issueIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ISS-[0-9]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "chapters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "versions",
+                "title",
+                "area",
+                "researchIds",
+                "problem",
+                "change",
+                "finding",
+                "recheck",
+                "metricIds",
+                "observations"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Z]+-[0-9]{2,}$"
+                },
+                "versions": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "area": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "researchIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9-]+$"
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "problem": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "change": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "finding": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "recheck": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "metricIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^MET-[A-Z0-9-]+$"
+                  },
+                  "minItems": 0,
+                  "uniqueItems": true
+                },
+                "observations": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "researchId",
+                      "sourceId",
+                      "note"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "researchId": {
+                        "type": "string",
+                        "pattern": "^[A-Z0-9-]+$"
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^REF-[A-Z0-9-]+$"
+                      },
+                      "note": {
+                        "type": "string",
+                        "pattern": "\\S"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        }
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic",
+          "examples",
+          "test"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "chapterId",
+                "note"
+              ],
+              "properties": {
+                "chapterId": {
+                  "type": "string",
+                  "pattern": "^[A-Z]+-[0-9]{2,}$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "test": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "metricIds",
+          "versions",
+          "title",
+          "note"
+        ],
+        "properties": {
+          "metricIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^MET-[A-Z0-9-]+$"
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "versions": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  }
+}

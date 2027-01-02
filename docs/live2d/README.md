@@ -4,6 +4,15 @@
 
 [全研究ID](experiments/README.md) ／ [キャラクター別の変遷](characters/README.md) ／ [旧判断](../../archive/README.md) ／ [未解決課題](issues/README.md)
 
+## 2人の制作を追う
+
+[症状別の比較と測定条件](cases/README.md)から、次のキャラクターで試す手順を選べます。
+
+- **[メイメイ](cases/meimei.md)**　横顔の作り直し、[明るい笑顔と母音](cases/meimei.md#mei-06)、[頭頂と分け目の連動](cases/meimei.md#mei-09)、[腕のつなぎ方](cases/meimei.md#mei-11)を経て手振りと跳躍へ。
+- **[アリサエマ](cases/arisaema.md)**　[髪を外した頬の検査](cases/arisaema.md#ari-03)、[耳前の毛の独立](cases/arisaema.md#ari-11)、[頭骨を固定した再測定](cases/arisaema.md#ari-14)。改善がほかの角度にも及ぶかを追います。
+
+## 工程から探す
+
 | 入口 | 具体例 |
 |---|---|
 | [手順書の版を選ぶ](manuals/README.md) | マコ・マドカ・イズミの失敗、G1〜G7、シュユへの適用 |

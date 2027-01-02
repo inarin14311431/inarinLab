@@ -89,3 +89,5 @@ WebGL 2のローカル比較ラボ、内部693×756 px。左右は本人基準�
 [note.com 1](https://note.com/tamalab_charadia/n/n7e8ec677fe3a)
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　頭骨を固定して、斜め下の髪の余白を測り直す](../../live2d/cases/arisaema.md#ari-14) · [2人の比較](../../live2d/cases/README.md)

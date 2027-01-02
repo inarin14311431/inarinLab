@@ -10,6 +10,13 @@
 - [公開版のJSON](https://inarin-lab.ripplinglake32.chatgpt.site/research.json) — サイト用に選んだ項目。head が公開元のコミット。lead は閲覧用の要約。
 - [最新の研究索引](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/INDEX.md) — GitHub main が正本。サイトは公開時点の写しで、更新時期が異なることがある。
 
+## 高可動2Dの制作事例
+
+- [2人の比較](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/live2d/cases/README.md) — 症状別の比較、数値の条件、次に試す順序。
+- [メイメイ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/live2d/cases/meimei.md) — 横顔の再構成、口、髪、カメラ追従、全身演技。
+- [アリサエマ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/live2d/cases/arisaema.md) — 頬の輪郭、耳の遮蔽、長い毛束、固定頭骨での計測。
+- [章から研究IDと指標IDを引く](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/live2d/cases.json) — 章は複数の版をまとめた索引。引用の際は元の研究IDと測定条件を確認する。
+
 ## 代表的な検証
 
 - TSU-90 — ツツジが水から人の姿になる間の鼻下の影だけを調整。[動画と記録](https://inarin-lab.ripplinglake32.chatgpt.site/#item/TSU-90)

@@ -11,7 +11,7 @@
 - 対象バージョン　A66 → A67 → A68
 - 検証状態　実測結果、検証済み
 - 根拠　制作物・検査記録の要約、数値の対象と条件は各指標を参照
-- 関連研究ID　[X-SCALP](X-SCALP.md)、[X-ANCHOR](X-ANCHOR.md)、[X-COLOR](X-COLOR.md)、[L2-A67](../../live2d/experiments/L2-A67.md)、[L2-A68](../../live2d/experiments/L2-A68.md)
+- 関連研究ID　[X-SCALP](X-SCALP.md)、[X-ANCHOR](X-ANCHOR.md)、[X-COLOR](X-COLOR.md)、[L2-A67](../../live2d/experiments/L2-A67.md)、[L2-A68](../../live2d/experiments/L2-A68.md)、[L2-A66](../../live2d/experiments/L2-A66.md)
 
 ## 研究目的
 
@@ -88,3 +88,5 @@ A68でも耳前の重なりと飾りの隠れ方は未解決。
 記録なし
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　単色の植毛で形を判定し、光沢と下地を戻す](../../live2d/cases/arisaema.md#ari-13) · [2人の比較](../../live2d/cases/README.md)

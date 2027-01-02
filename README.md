@@ -8,6 +8,8 @@
 
 **[研究索引](INDEX.md)**　[未解決課題](docs/ISSUES.md)　[次の実験](docs/ROADMAP.md)　[資料の範囲と欠落](docs/INVENTORY.md)
 
+**[メイメイとアリサエマの制作記録](docs/live2d/cases/README.md)**　横顔を描き直した[メイメイ](docs/live2d/cases/meimei.md#mei-04)と、頭骨から髪を組み直した[アリサエマ](docs/live2d/cases/arisaema.md#ari-13)。同じ症状で何を試し、どこまで改善できたかを、版ごとの測定値と人の所見で比較できます。
+
 | 作業 | 最初に読む資料 | 試験から得た判断 |
 |---|---|---|
 | 分割PSDを作る | [素材の作り方](docs/live2d/psd/README.md)・[実例](docs/live2d/evaluation/CASES.md) | マルベリのH3では、見えている部分を保てても、髪を外すと下地に欠損があった。 |

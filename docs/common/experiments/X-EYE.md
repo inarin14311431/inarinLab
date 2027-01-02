@@ -11,7 +11,7 @@
 - 対象バージョン　M15 → M16
 - 検証状態　実測結果、検証済み
 - 根拠　制作物・検査記録の要約、数値の対象と条件は各指標を参照
-- 関連研究ID　[X-CHEEK](X-CHEEK.md)、[X-ANGLE](X-ANGLE.md)、[L2-M16](../../live2d/experiments/L2-M16.md)
+- 関連研究ID　[X-CHEEK](X-CHEEK.md)、[X-ANGLE](X-ANGLE.md)、[L2-M16](../../live2d/experiments/L2-M16.md)、[L2-M15](../../live2d/experiments/L2-M15.md)、[L2-A13](../../live2d/experiments/L2-A13.md)
 
 ## 研究目的
 
@@ -92,3 +92,5 @@ M16比較版に実装。
 [github.com 1](https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/meimei-lab/README.md)
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　横を向くと頬が細く、奥の目は大きい](../../live2d/cases/meimei.md#mei-02) · [2人の比較](../../live2d/cases/README.md)

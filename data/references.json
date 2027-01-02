@@ -39298,5 +39298,3508 @@
     "result": "第93版のVRMから第94・95版を作成し、生成した第95版から第96版を作成。",
     "access": "参照のみ",
     "category": "検査記録"
+  },
+  {
+    "id": "REF-2126D7408752",
+    "kind": "references",
+    "title": "A03/生成記録.md",
+    "field": "live2d",
+    "version": "A03",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A03"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C4B3D5C4F864",
+    "kind": "references",
+    "title": "A04/生成記録.md",
+    "field": "live2d",
+    "version": "A04",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A04"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-F94E8C69553B",
+    "kind": "references",
+    "title": "A05/生成記録.md",
+    "field": "live2d",
+    "version": "A05",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A05"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-A0A3C144D023",
+    "kind": "references",
+    "title": "A35/アリサエマ_三面図.png",
+    "field": "live2d",
+    "version": "A35",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A35"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0A59ED2FDE64",
+    "kind": "references",
+    "title": "M20/検査/Meimei_M20_between_checks.json",
+    "field": "live2d",
+    "version": "M20",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M20"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-7329B55956B9",
+    "kind": "references",
+    "title": "M24/検査/verify24.json",
+    "field": "live2d",
+    "version": "M24",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-54C2A8569EFD",
+    "kind": "references",
+    "title": "M24/制作資料/work/verify24.cjs",
+    "field": "live2d",
+    "version": "M24",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-9AC81A95F3B8",
+    "kind": "references",
+    "title": "M36/制作資料/work/qa36.cjs",
+    "field": "live2d",
+    "version": "M36",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M36"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-38F9A44232F3",
+    "kind": "references",
+    "title": "M37/制作資料/work/qa37.cjs",
+    "field": "live2d",
+    "version": "M37",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M37"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-14B54F3E711F",
+    "kind": "references",
+    "title": "M40/制作資料/work/qa40.cjs",
+    "field": "live2d",
+    "version": "M40",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M40"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-4E9E26E94EAC",
+    "kind": "references",
+    "title": "M41/制作資料/work/qa41.cjs",
+    "field": "live2d",
+    "version": "M41",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M41"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-04B1D61B3236",
+    "kind": "references",
+    "title": "M41/検査/uv41.json",
+    "field": "live2d",
+    "version": "M41",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M41"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D9ED3F010A82",
+    "kind": "references",
+    "title": "M41/制作資料/work/uv41.cjs",
+    "field": "live2d",
+    "version": "M41",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M41"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-183706E8577F",
+    "kind": "references",
+    "title": "M46/検査/bang46.json",
+    "field": "live2d",
+    "version": "M46",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M46"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D6AD4B56204F",
+    "kind": "references",
+    "title": "M46/制作資料/work/bang46.cjs",
+    "field": "live2d",
+    "version": "M46",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M46"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-BB27889BCE4F",
+    "kind": "references",
+    "title": "M49/検査/tracks49.json",
+    "field": "live2d",
+    "version": "M49",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M49"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-F5E5D5521C6E",
+    "kind": "references",
+    "title": "M50/検査/edges50.json",
+    "field": "live2d",
+    "version": "M50",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M50"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-8567D133AF81",
+    "kind": "references",
+    "title": "M50/制作資料/work/edges50.cjs",
+    "field": "live2d",
+    "version": "M50",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M50"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-52CF63E54043",
+    "kind": "references",
+    "title": "M60/04_制作資料/shoulders.json",
+    "field": "live2d",
+    "version": "M60",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M60"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-ED30D6C5D040",
+    "kind": "references",
+    "title": "M61/04_制作資料/widths.json",
+    "field": "live2d",
+    "version": "M61",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M61"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2566ADE10DF2",
+    "kind": "references",
+    "title": "M61/04_制作資料/ソース/compare-motion.cjs",
+    "field": "live2d",
+    "version": "M61",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M61"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-E40B13B70B16",
+    "kind": "references",
+    "title": "M67/04_制作資料/hands-check.json",
+    "field": "live2d",
+    "version": "M67",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M67"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-89D8F5354825",
+    "kind": "references",
+    "title": "M67/04_制作資料/hug-audit.json",
+    "field": "live2d",
+    "version": "M67",
+    "characterId": "CH-MEIMEI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M67"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C6B952439AF0",
+    "kind": "references",
+    "title": "A11/検証メモ.md",
+    "field": "live2d",
+    "version": "A11",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A11"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-461810695472",
+    "kind": "references",
+    "title": "A11/check.json",
+    "field": "live2d",
+    "version": "A11",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A11"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B41785CF9785",
+    "kind": "references",
+    "title": "A11/hair.json",
+    "field": "live2d",
+    "version": "A11",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A11"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-5F306EEE0E6D",
+    "kind": "references",
+    "title": "A12/検証メモ.md",
+    "field": "live2d",
+    "version": "A12",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A12"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-3CD36E068958",
+    "kind": "references",
+    "title": "A12/comparison.json",
+    "field": "live2d",
+    "version": "A12",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A12"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-7DD11A282B77",
+    "kind": "references",
+    "title": "A12/lash-grid.json",
+    "field": "live2d",
+    "version": "A12",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A12"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-1CA3759B6E4E",
+    "kind": "references",
+    "title": "A13/検証メモ.md",
+    "field": "live2d",
+    "version": "A13",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A13"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B4EBCA42FA99",
+    "kind": "references",
+    "title": "A13/far-eye.json",
+    "field": "live2d",
+    "version": "A13",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A13"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-EA0788B32AD2",
+    "kind": "references",
+    "title": "A13/comparison.json",
+    "field": "live2d",
+    "version": "A13",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A13"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-49DAEB5147D0",
+    "kind": "references",
+    "title": "A14/検証メモ.md",
+    "field": "live2d",
+    "version": "A14",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A14"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0CEA445B0559",
+    "kind": "references",
+    "title": "A14/geometry.json",
+    "field": "live2d",
+    "version": "A14",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A14"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-93F9A90C16C0",
+    "kind": "references",
+    "title": "A14b/検証メモ.md",
+    "field": "live2d",
+    "version": "A14",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A14"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-FA25406D768F",
+    "kind": "references",
+    "title": "A14b/cheek.json",
+    "field": "live2d",
+    "version": "A14",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A14"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D0E4A52D8D5D",
+    "kind": "references",
+    "title": "A15/検証メモ.md",
+    "field": "live2d",
+    "version": "A15",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A15"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-FAA10CF39508",
+    "kind": "references",
+    "title": "A15/geometry.json",
+    "field": "live2d",
+    "version": "A15",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A15"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-9595E7779A43",
+    "kind": "references",
+    "title": "A15/eyes.json",
+    "field": "live2d",
+    "version": "A15",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A15"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-84C0F43D28C0",
+    "kind": "references",
+    "title": "A15/verification.json",
+    "field": "live2d",
+    "version": "A15",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A15"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-DCC649A5D720",
+    "kind": "references",
+    "title": "A23/制作メモ.md",
+    "field": "live2d",
+    "version": "A23",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A23"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-54C2C430DB45",
+    "kind": "references",
+    "title": "A23/metrics.json",
+    "field": "live2d",
+    "version": "A23",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A23"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-84FC7F7CE586",
+    "kind": "references",
+    "title": "A23/summary.json",
+    "field": "live2d",
+    "version": "A23",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A23"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-868783D512F2",
+    "kind": "references",
+    "title": "A23/deform.json",
+    "field": "live2d",
+    "version": "A23",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A23"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-41A47F4344F6",
+    "kind": "references",
+    "title": "A24/制作メモ.md",
+    "field": "live2d",
+    "version": "A24",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D2A1A39F92C5",
+    "kind": "references",
+    "title": "A24/deform.json",
+    "field": "live2d",
+    "version": "A24",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C526D9D9ABE9",
+    "kind": "references",
+    "title": "A24/parity.json",
+    "field": "live2d",
+    "version": "A24",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-F41E654A3E72",
+    "kind": "references",
+    "title": "A24/ui24.json",
+    "field": "live2d",
+    "version": "A24",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A24"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-85E222720694",
+    "kind": "references",
+    "title": "A25/制作メモ.md",
+    "field": "live2d",
+    "version": "A25",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A25"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-E729F129B249",
+    "kind": "references",
+    "title": "A25/projection25.json",
+    "field": "live2d",
+    "version": "A25",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A25"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2F1B85180EE8",
+    "kind": "references",
+    "title": "A25/anchors.json",
+    "field": "live2d",
+    "version": "A25",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A25"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-A112DE05874D",
+    "kind": "references",
+    "title": "A26/制作メモ.md",
+    "field": "live2d",
+    "version": "A26",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A26"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-AA4F3F3DFC6F",
+    "kind": "references",
+    "title": "A26/sweep.json",
+    "field": "live2d",
+    "version": "A26",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A26"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-3B503947DC0C",
+    "kind": "references",
+    "title": "A26/projection26.json",
+    "field": "live2d",
+    "version": "A26",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A26"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-F67247F66FD8",
+    "kind": "references",
+    "title": "A31/制作メモ.md",
+    "field": "live2d",
+    "version": "A31",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A31"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-250EC6943B2A",
+    "kind": "references",
+    "title": "A31/stats.json",
+    "field": "live2d",
+    "version": "A31",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A31"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2359EF263FA1",
+    "kind": "references",
+    "title": "A32/制作メモ.md",
+    "field": "live2d",
+    "version": "A32",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A32"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0229A43A8624",
+    "kind": "references",
+    "title": "A32/probe.json",
+    "field": "live2d",
+    "version": "A32",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A32"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-28434EE58F3C",
+    "kind": "references",
+    "title": "A34/画素の検査.json",
+    "field": "live2d",
+    "version": "A34",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A34"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-53CE11FEF8D2",
+    "kind": "references",
+    "title": "A33/画素の検査.json",
+    "field": "live2d",
+    "version": "A34",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A34"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-3590BC21E97C",
+    "kind": "references",
+    "title": "A37/PSD再合成.json",
+    "field": "live2d",
+    "version": "A37",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A37"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-9FBFAE89A0D8",
+    "kind": "references",
+    "title": "A37/PNG再合成.json",
+    "field": "live2d",
+    "version": "A37",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A37"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D07F4E30BD1C",
+    "kind": "references",
+    "title": "A37/ブラウザ再合成.json",
+    "field": "live2d",
+    "version": "A37",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A37"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-E5DE465E8839",
+    "kind": "references",
+    "title": "A38/neutral-check.json",
+    "field": "live2d",
+    "version": "A38",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A38"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-1D5B51197300",
+    "kind": "references",
+    "title": "A38/export.json",
+    "field": "live2d",
+    "version": "A38",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A38"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-9CC4B7855B68",
+    "kind": "references",
+    "title": "A40/mouth-check.json",
+    "field": "live2d",
+    "version": "A40",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A40"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-AA46DD602A47",
+    "kind": "references",
+    "title": "A43/lip-band.json",
+    "field": "live2d",
+    "version": "A43",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A43"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-ED3F185E221E",
+    "kind": "references",
+    "title": "A43/ends-report.json",
+    "field": "live2d",
+    "version": "A43",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A43"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-6D9C213BB17F",
+    "kind": "references",
+    "title": "A45/alpha.json",
+    "field": "live2d",
+    "version": "A45",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A45"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0D5426D9D12E",
+    "kind": "references",
+    "title": "A45/turn-report.json",
+    "field": "live2d",
+    "version": "A45",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A45"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-6F9319E4903C",
+    "kind": "references",
+    "title": "A47/rear-A46.json",
+    "field": "live2d",
+    "version": "A47",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A47"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-55883C0AA46F",
+    "kind": "references",
+    "title": "A47/rear-A47.json",
+    "field": "live2d",
+    "version": "A47",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A47"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-25F6F92F9441",
+    "kind": "references",
+    "title": "A53/shoulders.json",
+    "field": "live2d",
+    "version": "A53",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A53"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D6398784EC54",
+    "kind": "references",
+    "title": "A54/検証結果/geometry.json",
+    "field": "live2d",
+    "version": "A54",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A54"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-5AB83478EA94",
+    "kind": "references",
+    "title": "A54/measure54.cjs",
+    "field": "live2d",
+    "version": "A54",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A54"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C248B79219C1",
+    "kind": "references",
+    "title": "A55/検証結果/geometry.json",
+    "field": "live2d",
+    "version": "A55",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A55"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-CB5099EA06DB",
+    "kind": "references",
+    "title": "A55/検証結果/lock.json",
+    "field": "live2d",
+    "version": "A55",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A55"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-001C3B0D6E78",
+    "kind": "references",
+    "title": "A55/test-lock55.cjs",
+    "field": "live2d",
+    "version": "A55",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A55"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-17C438548F73",
+    "kind": "references",
+    "title": "A56/検証結果/geometry.json",
+    "field": "live2d",
+    "version": "A56",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A56"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0392BC64063A",
+    "kind": "references",
+    "title": "A56/measure56.cjs",
+    "field": "live2d",
+    "version": "A56",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A56"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-6A0D7780DA80",
+    "kind": "references",
+    "title": "A57/検証結果/ear57.json",
+    "field": "live2d",
+    "version": "A57",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A57"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-F8524326BF91",
+    "kind": "references",
+    "title": "A57/check57.cjs",
+    "field": "live2d",
+    "version": "A57",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A57"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-E0919306C1ED",
+    "kind": "references",
+    "title": "A58/検証結果/rear58.json",
+    "field": "live2d",
+    "version": "A58",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A58"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-DB7BE4C630EC",
+    "kind": "references",
+    "title": "A59/検証結果/arc59.json",
+    "field": "live2d",
+    "version": "A59",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A59"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-531E0415C563",
+    "kind": "references",
+    "title": "A59/check59.cjs",
+    "field": "live2d",
+    "version": "A59",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A59"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-CF3C08D332D9",
+    "kind": "references",
+    "title": "A60/qa/shape60.json",
+    "field": "live2d",
+    "version": "A60",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A60"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-D0193B37B0F4",
+    "kind": "references",
+    "title": "A60/check60.cjs",
+    "field": "live2d",
+    "version": "A60",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A60"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B1BBEC501C85",
+    "kind": "references",
+    "title": "A61/qa/shape61.json",
+    "field": "live2d",
+    "version": "A61",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A61"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-7C0AA07633D9",
+    "kind": "references",
+    "title": "A61/check61.cjs",
+    "field": "live2d",
+    "version": "A61",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A61"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B3528E130805",
+    "kind": "references",
+    "title": "A62/qa/sweep61.json",
+    "field": "live2d",
+    "version": "A62",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A62"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-24AF04CD324C",
+    "kind": "references",
+    "title": "A62/qa/sweep62.json",
+    "field": "live2d",
+    "version": "A62",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A62"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-0AFE2DC8BBB0",
+    "kind": "references",
+    "title": "A62/qa/match.json",
+    "field": "live2d",
+    "version": "A62",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A62"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-6E738017C338",
+    "kind": "references",
+    "title": "A63/qa/shape63.json",
+    "field": "live2d",
+    "version": "A63",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A63"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-810818AE3028",
+    "kind": "references",
+    "title": "A63/qa/boundary63.json",
+    "field": "live2d",
+    "version": "A63",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A63"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-6E5544638B7E",
+    "kind": "references",
+    "title": "A64/qa/shell63.json",
+    "field": "live2d",
+    "version": "A64",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A64"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-EAE680997D14",
+    "kind": "references",
+    "title": "A64/qa/shell64.json",
+    "field": "live2d",
+    "version": "A64",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A64"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B6830604300D",
+    "kind": "references",
+    "title": "A64/qa/shape64.json",
+    "field": "live2d",
+    "version": "A64",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A64"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-A290985B8DC3",
+    "kind": "references",
+    "title": "A65/qa/curvature65.json",
+    "field": "live2d",
+    "version": "A65",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A65"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C64AD6E69CE8",
+    "kind": "references",
+    "title": "A65/qa/shell65.json",
+    "field": "live2d",
+    "version": "A65",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A65"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-568EADE8468B",
+    "kind": "references",
+    "title": "A66/qa/temporal66.json",
+    "field": "live2d",
+    "version": "A66",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A66"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-03494261ADA3",
+    "kind": "references",
+    "title": "A66/qa/old66.json",
+    "field": "live2d",
+    "version": "A66",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A66"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-58D609574329",
+    "kind": "references",
+    "title": "A66/qa/shape66.json",
+    "field": "live2d",
+    "version": "A66",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A66"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B89E7A7153E3",
+    "kind": "references",
+    "title": "A67/qa/verify67.json",
+    "field": "live2d",
+    "version": "A67",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A67"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2133737957C9",
+    "kind": "references",
+    "title": "A67/qa/nod67.json",
+    "field": "live2d",
+    "version": "A67",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A67"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-A8AF07BD3CDB",
+    "kind": "references",
+    "title": "A68/qa/qa68.json",
+    "field": "live2d",
+    "version": "A68",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A68"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-B3E9ED58394B",
+    "kind": "references",
+    "title": "A68/qa/verify68.json",
+    "field": "live2d",
+    "version": "A68",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A68"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-AB805214FF69",
+    "kind": "references",
+    "title": "A69/qa/fringe69.json",
+    "field": "live2d",
+    "version": "A69",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A69"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-84E5DE39B7EE",
+    "kind": "references",
+    "title": "A69/qa/qa69.json",
+    "field": "live2d",
+    "version": "A69",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A69"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-3C3B8515DDA4",
+    "kind": "references",
+    "title": "A70/qa/continuity70.json",
+    "field": "live2d",
+    "version": "A70",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A70"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-CD97193D0520",
+    "kind": "references",
+    "title": "A71/qa/check71.json",
+    "field": "live2d",
+    "version": "A71",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A71"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-EB442D3B18AF",
+    "kind": "references",
+    "title": "A71/qa/verify71.json",
+    "field": "live2d",
+    "version": "A71",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A71"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-20CB6AA87590",
+    "kind": "references",
+    "title": "A72/geometry72.cjs",
+    "field": "live2d",
+    "version": "A72",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A72"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-5072F8643FE3",
+    "kind": "references",
+    "title": "A72/qa/check72.json",
+    "field": "live2d",
+    "version": "A72",
+    "characterId": "CH-ARISAEMA",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "版別の方法・条件を照合した制作資料。原本は非掲載。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A72"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "版別資料"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
   }
 ]

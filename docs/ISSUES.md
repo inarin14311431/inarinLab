@@ -32,7 +32,7 @@ ISS-03 ／ Live2D・高可動2D ／ 描画
 
 次の検証　斜めキーを伏せ、BとCの鼻、口角、顔端の誤差と目視を照合。
 
-[L2-E10](live2d/experiments/L2-E10.md)、[L2-E41](live2d/experiments/L2-E41.md)、[COM-FACE](common/experiments/COM-FACE.md)
+[L2-E10](live2d/experiments/L2-E10.md)、[L2-E41](live2d/experiments/L2-E41.md)、[COM-FACE](common/experiments/COM-FACE.md)、[L2-A14](live2d/experiments/L2-A14.md)、[L2-A15](live2d/experiments/L2-A15.md)、[L2-M20](live2d/experiments/L2-M20.md)、[L2-M24](live2d/experiments/L2-M24.md)
 
 ## P1　A72の初回描画差
 
@@ -42,7 +42,7 @@ ISS-04 ／ Live2D・高可動2D ／ 検査
 
 次の検証　同じ10姿勢を新規起動と再描画で保存し、端末とフレーム番号を残す。
 
-[L2-A71](live2d/experiments/L2-A71.md)、[L2-A72](live2d/experiments/L2-A72.md)
+[L2-A71](live2d/experiments/L2-A71.md)、[L2-A72](live2d/experiments/L2-A72.md)、[X-ANCHOR](common/experiments/X-ANCHOR.md)、[X-REVEAL](common/experiments/X-REVEAL.md)
 
 ## P1　VRM変換前後の表情と骨
 
@@ -110,9 +110,9 @@ ISS-05 ／ Live2D・高可動2D ／ 描画
 
 長さ一定でも見かけの伸縮と耳前の透けが残り得る。
 
-次の検証　揺れの入切で左右45°を頷かせ、側頭部と額に同じ検査窓を置く。
+次の検証　左右45°で頷き、側頭部と額に同じ検査窓を置く。固定頭骨、飾りなしの外形、毛束の中心線と投影長を別々に記録。正面近くも調べ、揺れと肩接触の有無を比べる。
 
-[L2-S24](live2d/experiments/L2-S24.md)、[L2-A72](live2d/experiments/L2-A72.md)、[X-REVEAL](common/experiments/X-REVEAL.md)
+[L2-S24](live2d/experiments/L2-S24.md)、[L2-A72](live2d/experiments/L2-A72.md)、[X-REVEAL](common/experiments/X-REVEAL.md)、[L2-M46](live2d/experiments/L2-M46.md)、[L2-M50](live2d/experiments/L2-M50.md)、[L2-A59](live2d/experiments/L2-A59.md)、[L2-A65](live2d/experiments/L2-A65.md)、[L2-A66](live2d/experiments/L2-A66.md)
 
 ## P2　首元の手直し回数
 
@@ -142,7 +142,7 @@ ISS-08 ／ Live2D・高可動2D ／ 素材
 
 次の検証　指の重なりを描き分けた手を2種類用意し、静止と短い動画を人が判別する。
 
-[L2-M66](live2d/experiments/L2-M66.md)、[L2-M67](live2d/experiments/L2-M67.md)
+[L2-M66](live2d/experiments/L2-M66.md)、[L2-M67](live2d/experiments/L2-M67.md)、[L2-M56AB](live2d/experiments/L2-M56AB.md)、[L2-M61](live2d/experiments/L2-M61.md)
 
 ## P2　上半身と蛇身の再統合
 

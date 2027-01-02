@@ -89,3 +89,5 @@ WebGL 2のローカル比較ラボ、内部693×756 px。左右は本人基準�
 記録なし
 
 [総合索引](../../../INDEX.md) · [分野の実験一覧](README.md)
+
+[制作の経緯　単色の植毛で形を判定し、光沢と下地を戻す](../../live2d/cases/arisaema.md#ari-13) · [2人の比較](../../live2d/cases/README.md)

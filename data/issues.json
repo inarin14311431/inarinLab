@@ -1,0 +1,762 @@
+[
+  {
+    "id": "ISS-01",
+    "kind": "issues",
+    "title": "H1・H2の原報告を回収",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "マルベリH3以前の条件と採否は未確認。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-MUL-H03"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "原報告に原画識別子・領域・閾値がある場合のみ時系列を接続する。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "素材",
+    "next": "原報告に原画識別子・領域・閾値がある場合のみ時系列を接続する。"
+  },
+  {
+    "id": "ISS-02",
+    "kind": "issues",
+    "title": "原画保持と塗り足しの両立",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "H4では欠損を減らしても誤差が悪化。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-MUL-H03",
+      "L2-MUL-H04",
+      "L2-MUL-H04G"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "H3、H4、β、γを同じ領域で再合成。遮蔽解除前後とRGB差分を並べる。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "素材",
+    "next": "H3、H4、β、γを同じ領域で再合成。遮蔽解除前後とRGB差分を並べる。"
+  },
+  {
+    "id": "ISS-03",
+    "kind": "issues",
+    "title": "顔の横滑りと斜めの補間",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "9方向の既知点が一致しても中間の頬は保証できない。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E10",
+      "L2-E41",
+      "COM-FACE"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "斜めキーを伏せ、BとCの鼻、口角、顔端の誤差と目視を照合。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "描画",
+    "next": "斜めキーを伏せ、BとCの鼻、口角、顔端の誤差と目視を照合。"
+  },
+  {
+    "id": "ISS-04",
+    "kind": "issues",
+    "title": "A72の初回描画差",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "再検証では消えた差が起動時だけ出る可能性。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A71",
+      "L2-A72"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同じ10姿勢を新規起動と再描画で保存し、端末とフレーム番号を残す。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "同じ10姿勢を新規起動と再描画で保存し、端末とフレーム番号を残す。"
+  },
+  {
+    "id": "ISS-11",
+    "kind": "issues",
+    "title": "VRM変換前後の表情と骨",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "定義数だけでは閉眼や眉の重複を検出できない。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "3D-PULQUE-0",
+      "PUL-FACE",
+      "PUL-BELT"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "Pulqueの0系・1系の出所を照合し、同一カメラで閉眼、視線、腰小物を確認。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "モデル",
+    "next": "Pulqueの0系・1系の出所を照合し、同一カメラで閉眼、視線、腰小物を確認。"
+  },
+  {
+    "id": "ISS-14",
+    "kind": "issues",
+    "title": "多方向画像とランドマークの対応",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "3Dの座標系と2Dの本人左右が揃わないと誤差に符号違いが混ざる。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "COM-FACE",
+      "L2-M15",
+      "L2-M22"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同一の焦点距離、投影法、角度表で両目・鼻・顎・耳を投影し原点と向きを記録。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "連携",
+    "next": "同一の焦点距離、投影法、角度表で両目・鼻・顎・耳を投影し原点と向きを記録。"
+  },
+  {
+    "id": "ISS-16",
+    "kind": "issues",
+    "title": "生成条件と再利用条件の記録",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "原画、モデル、加工履歴の共有範囲が個別に異なる。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "HEAD-02",
+      "L2-G01"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "由来、利用条件の確認日、生成条件と差分範囲を記録し、公開可能な最小試料を選ぶ。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "運用",
+    "next": "由来、利用条件の確認日、生成条件と差分範囲を記録し、公開可能な最小試料を選ぶ。"
+  },
+  {
+    "id": "ISS-18",
+    "kind": "issues",
+    "title": "ツツジの俯瞰と半閉じ",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "第96版で俯瞰時の前髪遮蔽と閉眼途中の左右差が残る。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-94",
+      "TSU-95",
+      "TSU-96"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "第96版を固定し、頬、目と前髪を順に切り替えて、左右の虹彩の見える面積と正面の口元を比較する。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "モデル",
+    "next": "第96版を固定し、頬、目と前髪を順に切り替えて、左右の虹彩の見える面積と正面の口元を比較する。"
+  },
+  {
+    "id": "ISS-21",
+    "kind": "issues",
+    "title": "E10の精度と描画時間",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "Cは斜めを伏せた条件の一部で改善しても全条件では優位にならない。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-E10-DEPTH",
+      "X-E10-SCAN",
+      "L2-E10"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同じ点と端末でBとCの誤差・p95を併記し、未検査の口用に専用の領域を設ける。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "同じ点と端末でBとCの誤差・p95を併記し、未検査の口用に専用の領域を設ける。"
+  },
+  {
+    "id": "ISS-22",
+    "kind": "issues",
+    "title": "ライラR17の別添管理表の版ずれ",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "別添64部品のID・枠・表示は合うが、ハッシュはR16、統計も60層のまま。",
+    "priority": "P1",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "PSD-AUDIT-LYRA17",
+      "L2-LYR-R17",
+      "PSD-AUDIT-WRIST"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "R17のPSDから検査用の管理表を別名で生成し、R18が参照するR17の値と照合。旧管理表は履歴に残す。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "R17のPSDから検査用の管理表を別名で生成し、R18が参照するR17の値と照合。旧管理表は履歴に残す。"
+  },
+  {
+    "id": "ISS-05",
+    "kind": "issues",
+    "title": "頭骨と毛束の投影を分離",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "長さ一定でも見かけの伸縮と耳前の透けが残り得る。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-S24",
+      "L2-A72",
+      "X-REVEAL"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "揺れの入切で左右45°を頷かせ、側頭部と額に同じ検査窓を置く。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "描画",
+    "next": "揺れの入切で左右45°を頷かせ、側頭部と額に同じ検査窓を置く。"
+  },
+  {
+    "id": "ISS-06",
+    "kind": "issues",
+    "title": "首元の手直し回数",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "シュユの髪と首は版を重ねた。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-SHU-S12",
+      "L2-SHU-S13"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "次の原画で最初に顎と襟の距離を決め、後ろ髪の裾まで検査して修正回数を残す。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "素材",
+    "next": "次の原画で最初に顎と襟の距離を決め、後ろ髪の裾まで検査して修正回数を残す。"
+  },
+  {
+    "id": "ISS-07",
+    "kind": "issues",
+    "title": "体の回転差分の再開条件",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "色・光沢差と襟の滑りで旧系列は凍結。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E35",
+      "L2-E45",
+      "L2-E46",
+      "L2-S21"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "正面1枚を対照にし、不足部位だけ共通の色・光を与えた差分で5、10、15°を再比較。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "描画",
+    "next": "正面1枚を対照にし、不足部位だけ共通の色・光を与えた差分で5、10、15°を再比較。"
+  },
+  {
+    "id": "ISS-08",
+    "kind": "issues",
+    "title": "前に出す手の判読",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "拡大率を変えても手のひらと甲の区別が弱い。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M66",
+      "L2-M67"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "指の重なりを描き分けた手を2種類用意し、静止と短い動画を人が判別する。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "素材",
+    "next": "指の重なりを描き分けた手を2種類用意し、静止と短い動画を人が判別する。"
+  },
+  {
+    "id": "ISS-09",
+    "kind": "issues",
+    "title": "上半身と蛇身の再統合",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "A72の上半身側の評価を全身に適用できない。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-A16",
+      "L2-A21",
+      "L2-A72"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "肩と腰の支点を固定してA16の尾運動と現在の首を合わせ、接地と重なりを撮る。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "描画",
+    "next": "肩と腰の支点を固定してA16の尾運動と現在の首を合わせ、接地と重なりを撮る。"
+  },
+  {
+    "id": "ISS-10",
+    "kind": "issues",
+    "title": "実機でのフレーム時間",
+    "field": "live2d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "E39の軽量化と現行の多束描画で計測環境が揃っていない。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E39",
+      "L2-M54",
+      "L2-S26"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同じ解像度で冷起動、定常、カメラ入切のフレーム時間分布と描画抜けを記録。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "同じ解像度で冷起動、定常、カメラ入切のフレーム時間分布と描画抜けを記録。"
+  },
+  {
+    "id": "ISS-12",
+    "kind": "issues",
+    "title": "衣装と体の適合",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "袖と襟の局所修正で別の断面が悪化し得る。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "SHI-04",
+      "SHI-COLLAR"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "袖以外の頂点差、正背面と挙腕時の折れを記録。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "モデル",
+    "next": "袖以外の頂点差、正背面と挙腕時の折れを記録。"
+  },
+  {
+    "id": "ISS-13",
+    "kind": "issues",
+    "title": "補助骨と揺れの実機互換",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "構造検査ではコライダー位置や貫通を判定できない。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "KAG-V19B",
+      "3D-VRMA-POOL",
+      "3D-LILY-07"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同じ歩行と停止を複数ビューアで再生し、ボーン追従と衣装の重なりを確認。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "同じ歩行と停止を複数ビューアで再生し、ボーン追従と衣装の重なりを確認。"
+  },
+  {
+    "id": "ISS-15",
+    "kind": "issues",
+    "title": "隠れ面を利用した2D分割",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "3D由来の隠れ面を使ったときの質感差が未検証。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-REVEAL",
+      "SHI-02",
+      "L2-G05"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同一モデルの部位IDと奥行きを書き出し、補完域だけに合成して原画保持と解除時の欠損を別集計。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "連携",
+    "next": "同一モデルの部位IDと奥行きを書き出し、補完域だけに合成して原画保持と解除時の欠損を別集計。"
+  },
+  {
+    "id": "ISS-17",
+    "kind": "issues",
+    "title": "測定値の再現性",
+    "field": "common",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "独立検査と過去の測定で異なる集計単位がある。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-G06",
+      "3D-VRMA-POOL"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "同一入力の層数、面数、欠損領域と解析器の版を記録し、異なる定義は別列にする。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "検査",
+    "next": "同一入力の層数、面数、欠損領域と解析器の版を記録し、異なる定義は別列にする。"
+  },
+  {
+    "id": "ISS-20",
+    "kind": "issues",
+    "title": "プルエカの眉と前髪",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "顔の角度違いが見た目の比較に混入する。",
+    "priority": "P2",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "PUR-12",
+      "PUR-BROW"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "原画と同じ角度で眉と前髪を1枚ずつ切り替え、全身比と切り分ける。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "モデル",
+    "next": "原画と同じ角度で眉と前髪を1枚ずつ切り替え、全身比と切り分ける。"
+  },
+  {
+    "id": "ISS-19",
+    "kind": "issues",
+    "title": "アンズの顔と全身",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [
+      "未解決"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "第24版で休止。顔の同一性、袖と手、背面の尻尾の付け根に課題。",
+    "priority": "P3",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "ANZ-24"
+    ],
+    "paths": [
+      "docs/ISSUES.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [
+      "三面図で耳の構成を決め、鼻・口・顎の位置を合わせてから側面と背面を再検査。"
+    ],
+    "recheck": [],
+    "sourceIds": [],
+    "scope": "モデル",
+    "next": "三面図で耳の構成を決め、鼻・口・顎の位置を合わせてから側面と背面を再検査。"
+  }
+]

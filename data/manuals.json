@@ -1,0 +1,523 @@
+[
+  {
+    "id": "MAN-PSD-01",
+    "kind": "manuals",
+    "title": "パーツPSDの組み立て",
+    "field": "live2d",
+    "version": "初期",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "正方形クロップとキー色を決め、奥から手前に組む。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-KAG-01",
+      "L2-KAG-02"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8DE2534D100D"
+    ],
+    "application": "見る側の左右で命名。顔に混入した首に注意。"
+  },
+  {
+    "id": "MAN-PSD-02",
+    "kind": "manuals",
+    "title": "部位を独立させる依頼",
+    "field": "live2d",
+    "version": "作画指示",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "一つの依頼で対象の部位、残す線、描かない隣接部品を指定。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-MAD-PSD",
+      "L2-MAK-PSD"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-41A19C33EBA5"
+    ],
+    "application": "他部位の残像を拡大確認。"
+  },
+  {
+    "id": "MAN-PSD-03",
+    "kind": "manuals",
+    "title": "AI分割PSDの独立試験",
+    "field": "live2d",
+    "version": "v0.7",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "イズミ・マルベリ・マドカの後にマコの報告から改訂。G1〜G7の確認工程。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-G01",
+      "L2-G07"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-CA3DB8D94673"
+    ],
+    "application": "独立試験用の未実証版。95点は目標。"
+  },
+  {
+    "id": "MAN-PSD-04",
+    "kind": "manuals",
+    "title": "遮蔽、長髪、9方向",
+    "field": "live2d",
+    "version": "v0.9",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "v0.8由来の3種マスクと検査を継承し、長髪・半目・白線・追従を整理。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-G05",
+      "L2-MUL-H03",
+      "L2-KAN-R6"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/PSD_MANUAL.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-FF55959AE584"
+    ],
+    "application": "素材単位の検査とKF1の引渡し。"
+  },
+  {
+    "id": "MAN-PSD-05",
+    "kind": "manuals",
+    "title": "体の回転差分",
+    "field": "live2d",
+    "version": "v2.0",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "回転絵を作る前に差分PSDと対応点を測る。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E30",
+      "L2-E35"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/PSD_MANUAL_v2.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-5059468DA32D"
+    ],
+    "application": "広角の研究用。標準を変更した次版も確認。"
+  },
+  {
+    "id": "MAN-PSD-06",
+    "kind": "manuals",
+    "title": "小角度を正面1枚で試す",
+    "field": "live2d",
+    "version": "v3",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "ライラで色や形のずれを直す往復が続き、体を15°目標の正面補正へ。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E41",
+      "L2-LYR-R37"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/PSD_MANUAL_v3.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-48C595551850"
+    ],
+    "application": "不足部位だけ追加。顔の可動域とは別。"
+  },
+  {
+    "id": "MAN-PSD-07",
+    "kind": "manuals",
+    "title": "シュユと顎から首",
+    "field": "live2d",
+    "version": "v4",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "切り口→後ろ髪→横髪を確認。裾を首の脇へ延長。首と襟の間隔を最初に決める。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-SHU-S06",
+      "L2-SHU-S13",
+      "L2-E52"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/PSD_MANUAL_v4.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-62494BAF96BA"
+    ],
+    "application": "v3を補足。手直し1回以内は目標。"
+  },
+  {
+    "id": "MAN-PSD-08",
+    "kind": "manuals",
+    "title": "キーフォームの座標",
+    "field": "live2d",
+    "version": "KF",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "共通の頭部変形にキャラ固有の角度別補正を加える。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E04",
+      "L2-E08"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/KEYFORMS.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-F670D7D6E61D"
+    ],
+    "application": "残差方式への補正の二重適用を避ける。"
+  },
+  {
+    "id": "MAN-PSD-09",
+    "kind": "manuals",
+    "title": "固有奥行きと残差",
+    "field": "live2d",
+    "version": "E10",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "A標準、B形状キー、C投影と残差。要求と実際の方式を記録。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E10"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/DEPTH.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-48F95FDC3943"
+    ],
+    "application": "データ不足時のB、Aへのフォールバックを判定。"
+  },
+  {
+    "id": "MAN-PSD-10",
+    "kind": "manuals",
+    "title": "描き込み口と連続補間",
+    "field": "live2d",
+    "version": "口形",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "差分の口と描画側の口の扱いを切り分ける。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E07",
+      "L2-A43"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/MOUTH.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C0C24F20BE00"
+    ],
+    "application": "口形に加えて色の終端も点検。"
+  },
+  {
+    "id": "MAN-PSD-11",
+    "kind": "manuals",
+    "title": "旧ラボの操作と測定",
+    "field": "live2d",
+    "version": "E52",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "角度、設定の保存、比較表示、動作試験。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-E52",
+      "L2-CHECK"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [
+      "https://github.com/inarin14311431/udonarium_lily/blob/e3762f43dfb95cbdaf829377ad7fcc96a375334d/tools/puppet-lab/README.md"
+    ],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-3F871D5DFA72"
+    ],
+    "application": "試験設定と組み込み時の既定を区別。"
+  },
+  {
+    "id": "MAN-VRM",
+    "kind": "manuals",
+    "title": "ツツジのVRM制作",
+    "field": "3d",
+    "version": "既存公開版",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "座標を固定し、髪全体の光と動く部分を区別して体と衣装を早期に動かす。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "3D-TSU-VRM-96"
+    ],
+    "paths": [
+      "docs/MANUALS.md",
+      "VRM_TSUTSUJI_AI_MANUAL.md",
+      "videos/Tsutsuji-Aqua-90.mp4"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-46F1ACC583DF"
+    ],
+    "application": "VRMへ持ち出す要素と独自演出を分ける。"
+  },
+  {
+    "id": "MAN-ACT",
+    "kind": "manuals",
+    "title": "アクト紹介の演出JSON",
+    "field": "common",
+    "version": "既存公開版",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "場面の種類、座標、色、変数と読込前チェック。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [],
+    "paths": [
+      "docs/MANUALS.md",
+      "ACT_SHOWCASE_AI_MANUAL.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-085E8EB9F878"
+    ],
+    "application": "既存の演出資料。変形エンジンの性能評価の対象外。"
+  },
+  {
+    "id": "MAN-3D-01",
+    "kind": "manuals",
+    "title": "3D制作カルテ",
+    "field": "3d",
+    "version": "v0.1",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "襟の独立評価と右袖の試作に適用した。",
+    "summary": "部位別指示、開始・再開の条件と比較の記録を残す。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "3D-PROCEDURE",
+      "SHI-04",
+      "SHI-COLLAR"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-A02407163AFA",
+      "REF-41593EA17648",
+      "REF-B415B99B2255",
+      "REF-242E0A54B981",
+      "REF-B1E94B3F1833"
+    ],
+    "application": "シブキの襟と右袖を例に局所修正を評価。"
+  },
+  {
+    "id": "MAN-M56",
+    "kind": "manuals",
+    "title": "全身の関節とパーツ分け",
+    "field": "live2d",
+    "version": "M56別試験",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "隠れ面の露出、重なり順の交代、形状維持を見て分割を決める。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "L2-M56AB",
+      "L2-M61"
+    ],
+    "paths": [
+      "docs/MANUALS.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-6669DAF70135"
+    ],
+    "application": "塗り重ねのない肘と手首は隣接ボーンで連続変形。"
+  },
+  {
+    "id": "MAN-3D-96",
+    "kind": "manuals",
+    "title": "VRM出力後の顔と表情の再検査",
+    "field": "3d",
+    "version": "96追補",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "単体VRMの修正と表示側の補正を区別。",
+    "summary": "単体VRMの修正と表示側の補正を区別。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-94",
+      "TSU-95",
+      "TSU-96"
+    ],
+    "paths": [
+      "docs/MANUALS.md",
+      "docs/3d/vrm/README.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7759FAD6CB47"
+    ],
+    "application": "第96版を基準に視点依存の補正と表情を確認。"
+  }
+]

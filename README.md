@@ -2,6 +2,10 @@
 
 一枚絵から動くキャラクターを作る過程で、何を試し、何が崩れ、どの条件で改善したかを記録しています。2Dモデルと3Dモデルを別々に追い、投影、遮蔽、形状の計測で両方の結果を照合します。
 
+**[公開サイト](https://inarin-lab.ripplinglake32.chatgpt.site)**　[利用条件](RIGHTS.md)
+
+研究成果・独自の制作手順・測定データは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で利用できます。キャラクターの創作的な表現、画像・映像・モデル等の素材、ソースコード、第三者の資料は対象外です。[適用範囲と権利表記](RIGHTS.md)をご覧ください。
+
 **[研究索引](INDEX.md)**　[未解決課題](docs/ISSUES.md)　[次の実験](docs/ROADMAP.md)　[資料の範囲と欠落](docs/INVENTORY.md)
 
 | 作業 | 最初に読む資料 | 試験から得た判断 |

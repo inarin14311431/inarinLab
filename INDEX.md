@@ -7,12 +7,12 @@
 | 分野 | 記録数 | 記録一覧 | キャラクター履歴 |
 |---|---|---|---|
 | [Live2D・高可動2D](docs/live2d/README.md) | 303 | [検証と実装](docs/live2d/experiments/README.md) | [版別](docs/live2d/characters/README.md) |
-| [3Dモデル・VRM](docs/3d/README.md) | 258 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
+| [3Dモデル・VRM](docs/3d/README.md) | 259 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
 | [2D・3D共通](docs/common/README.md) | 28 | [検証と実装](docs/common/experiments/README.md) | 分野横断 |
 
-研究・実装記録 589 件のうち、実測結果または検証済みの分類で結果本文があるものは 318 件。数値は 707 項目。キャラクター 16 件、優先課題 22 件。
+研究・実装記録 590 件のうち、実測結果または検証済みの分類で結果本文があるものは 319 件。数値は 712 項目。キャラクター 16 件、優先課題 22 件。
 
-出典 1247 件（公開 154 件、名称・要約のみ 1093 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
+出典 1248 件（公開 154 件、名称・要約のみ 1094 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
 
 [収集範囲・件数の定義](docs/INVENTORY.md) · [手引き](docs/MANUALS.md) · [参考資料](docs/REFERENCES.md) · [定期調査](docs/research/INDEX.md) · [旧結論と再試験](archive/README.md) · [JSONの使い方](data/README.md)
 

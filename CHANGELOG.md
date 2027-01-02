@@ -2,6 +2,8 @@
 
 ## 2027-01-02　制作データの復元性を検査
 
+- [3D保全検査](docs/3d/experiments/VRM-RESTORE-01.md)で本体、開封結果、外部依存を再照合し、既存の問題を記録した。
+
 - [世代管理と調査手順](docs/common/automation/storage.md)を追加。[ZIP全体の復元検査](docs/common/experiments/X-ZIP-RECOVERY.md)では素材照合と圧縮後の一致を別々に記録した。
 
 - [メイメイのP2D](docs/live2d/experiments/P2D-AUDIT-MEIMEI.md)で高精細な格納画像を検出。[読込検査](tools/live2d/p2d_audit.py)を追加。

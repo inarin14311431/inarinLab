@@ -27497,5 +27497,200 @@
     "unit": "B",
     "value": 2097250755,
     "condition": "圧縮後の同一性を確認した22件の論理サイズ。削除量やディスク空き容量とは別。"
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/3d/experiments/VRM-RESTORE-01.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8136D5A9C017"
+    ],
+    "id": "MET-VRM-RESTORE-01-01",
+    "kind": "metrics",
+    "experimentId": "VRM-RESTORE-01",
+    "title": "3D原本・派生ファイルの照合数",
+    "summary": "VRM 100、VRMA 17、GLB 181、glTF 1、blend 268、blend1 8。制作ツリーで選定したファイルを整理前と整理後にSHA-256照合。",
+    "result": "575件",
+    "unit": "件",
+    "condition": "VRM 100、VRMA 17、GLB 181、glTF 1、blend 268、blend1 8。制作ツリーで選定したファイルを整理前と整理後にSHA-256照合。",
+    "value": 575
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/3d/experiments/VRM-RESTORE-01.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8136D5A9C017"
+    ],
+    "id": "MET-VRM-RESTORE-01-02",
+    "kind": "metrics",
+    "experimentId": "VRM-RESTORE-01",
+    "title": "Blenderでの開封成功数",
+    "summary": "Blender 5.3.0のバックグラウンド読込。blend 268件と自動バックアップ8件。スクリプトの自動実行は無効、再保存なし。",
+    "result": "276件",
+    "unit": "件",
+    "condition": "Blender 5.3.0のバックグラウンド読込。blend 268件と自動バックアップ8件。スクリプトの自動実行は無効、再保存なし。",
+    "value": 276
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/3d/experiments/VRM-RESTORE-01.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8136D5A9C017"
+    ],
+    "id": "MET-VRM-RESTORE-01-03",
+    "kind": "metrics",
+    "experimentId": "VRM-RESTORE-01",
+    "title": "主要VRMの読込成功数",
+    "summary": "ツツジ96、シブキ、プルケ、カガチv19b、マコ。Blender標準glTFインポータを使用。",
+    "result": "5件",
+    "unit": "件",
+    "condition": "ツツジ96、シブキ、プルケ、カガチv19b、マコ。Blender標準glTFインポータを使用。",
+    "value": 5
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/3d/experiments/VRM-RESTORE-01.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8136D5A9C017"
+    ],
+    "id": "MET-VRM-RESTORE-01-04",
+    "kind": "metrics",
+    "experimentId": "VRM-RESTORE-01",
+    "title": "構造検査でのメッシュ欠落",
+    "summary": "100件のVRMのうちメッシュがない既存のマコの試作。整理前後の両方で検出。",
+    "result": "3件",
+    "unit": "件",
+    "condition": "100件のVRMのうちメッシュがない既存のマコの試作。整理前後の両方で検出。",
+    "value": 3
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/3d/experiments/VRM-RESTORE-01.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8136D5A9C017"
+    ],
+    "id": "MET-VRM-RESTORE-01-05",
+    "kind": "metrics",
+    "experimentId": "VRM-RESTORE-01",
+    "title": "外部参照状態の変化",
+    "summary": "13パス中12件は同じSHA-256、残る1件は両時点とも元のパスにファイルがない。相対パスを解決した上で重複排除。",
+    "result": "0件",
+    "unit": "件",
+    "condition": "13パス中12件は同じSHA-256、残る1件は両時点とも元のパスにファイルがない。相対パスを解決した上で重複排除。",
+    "value": 0
   }
 ]

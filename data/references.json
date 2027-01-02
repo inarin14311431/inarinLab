@@ -39198,5 +39198,38 @@
     "result": "照合表と復元情報を非公開保存。",
     "access": "参照のみ",
     "category": "検査記録"
+  },
+  {
+    "field": "3d",
+    "version": "保全検査01",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "VRM-RESTORE-01"
+    ],
+    "paths": [
+      "docs/REFERENCES.md"
+    ],
+    "urls": [],
+    "tags": [
+      "外部参照",
+      "保全",
+      "読込検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "id": "REF-8136D5A9C017",
+    "kind": "references",
+    "title": "3D原本と外部依存の整理前後照合（保全検査01）",
+    "summary": "モデルごとの構造、ハッシュ、開封結果、参照状態の二時点比較。",
+    "result": "端末固有の情報と原本は非公開。",
+    "access": "参照のみ",
+    "category": "検査記録"
   }
 ]

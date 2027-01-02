@@ -2,7 +2,7 @@
 
 # 2D・3D共通の検証記録
 
-[総合索引](../../../INDEX.md) · 27件。各版の当時の判断を収録。
+[総合索引](../../../INDEX.md) · 28件。各版の当時の判断を収録。
 
 ## 共通・指定なし
 
@@ -11,6 +11,7 @@
 | [PSD-AUDIT-MANIFEST](PSD-AUDIT-MANIFEST.md) | R1–R37・R3/R4/R6・S05–S13 | 共通・指定なし | 層の並びとmanifestの照合 | 実測結果 |
 | [PSD-AUDIT-STRUCT](PSD-AUDIT-STRUCT.md) | 2027-01-02 | 共通・指定なし | 実PSDの構造とレイヤー名の一意性 | 実測結果 |
 | [X-WIRE](X-WIRE.md) | 比較計画 | 共通・指定なし | UVとワイヤーフレームを使った塗りの再現性 | 仮説 |
+| [X-ZIP-RECOVERY](X-ZIP-RECOVERY.md) | 復元検査01 | 共通・指定なし | 展開済みの配布ZIPは元のバイト列まで戻るか | 実測結果、検証済み |
 
 ## アリサエマ
 

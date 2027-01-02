@@ -2,6 +2,8 @@
 
 ## 2027-01-02　制作データの復元性を検査
 
+- [世代管理と調査手順](docs/common/automation/storage.md)を追加。[ZIP全体の復元検査](docs/common/experiments/X-ZIP-RECOVERY.md)では素材照合と圧縮後の一致を別々に記録した。
+
 - [メイメイのP2D](docs/live2d/experiments/P2D-AUDIT-MEIMEI.md)で高精細な格納画像を検出。[読込検査](tools/live2d/p2d_audit.py)を追加。
 - [カガチ v1〜14](docs/3d/evaluation/kagachi-v01-14.md)を再確認。同容量でも内容の異なる版を識別した。
 - ツツジの[初期短編](docs/3d/experiments/TSU-FILM-BASE.md)、[V8](docs/3d/experiments/TSU-FILM-08.md)、[V9](docs/3d/experiments/TSU-FILM-09.md)で既存媒体を復号。生成処理だけでは埋まらない区間と、保持する旧版の依存を記録した。

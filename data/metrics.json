@@ -27345,5 +27345,157 @@
       "計測値"
     ],
     "experimentId": "KAG-V01-14"
+  },
+  {
+    "field": "common",
+    "version": "復元検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-ZIP-RECOVERY"
+    ],
+    "paths": [
+      "docs/common/experiments/X-ZIP-RECOVERY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "ZIP",
+      "復元性"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-6C3C21A14BC8"
+    ],
+    "id": "MET-X-ZIP-RECOVERY-01",
+    "kind": "metrics",
+    "experimentId": "X-ZIP-RECOVERY",
+    "title": "展開済みの照合対象",
+    "summary": "2Dで19、3Dで21。全メンバーが同じ構成で展開され、ファイルごとのSHA-256が一致したZIPのみ。",
+    "result": "40件",
+    "unit": "件",
+    "value": 40,
+    "condition": "2Dで19、3Dで21。全メンバーが同じ構成で展開され、ファイルごとのSHA-256が一致したZIPのみ。"
+  },
+  {
+    "field": "common",
+    "version": "復元検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-ZIP-RECOVERY"
+    ],
+    "paths": [
+      "docs/common/experiments/X-ZIP-RECOVERY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "ZIP",
+      "復元性"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-6C3C21A14BC8"
+    ],
+    "id": "MET-X-ZIP-RECOVERY-02",
+    "kind": "metrics",
+    "experimentId": "X-ZIP-RECOVERY",
+    "title": "展開済みの照合メンバー",
+    "summary": "40件のうちディレクトリを除いた2Dの242点と3Dの1,244点。再利用素材も出現ごとに計上。",
+    "result": "1486点",
+    "unit": "点",
+    "value": 1486,
+    "condition": "40件のうちディレクトリを除いた2Dの242点と3Dの1,244点。再利用素材も出現ごとに計上。"
+  },
+  {
+    "field": "common",
+    "version": "復元検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-ZIP-RECOVERY"
+    ],
+    "paths": [
+      "docs/common/experiments/X-ZIP-RECOVERY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "ZIP",
+      "復元性"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-6C3C21A14BC8"
+    ],
+    "id": "MET-X-ZIP-RECOVERY-03",
+    "kind": "metrics",
+    "experimentId": "X-ZIP-RECOVERY",
+    "title": "圧縮後の同一性を再現",
+    "summary": "選定した2Dの6件と3Dの16件。元のZIP全体のSHA-256まで一致。全40件に同じ再構築試験をしたわけではない。",
+    "result": "22件",
+    "unit": "件",
+    "value": 22,
+    "condition": "選定した2Dの6件と3Dの16件。元のZIP全体のSHA-256まで一致。全40件に同じ再構築試験をしたわけではない。"
+  },
+  {
+    "field": "common",
+    "version": "復元検査01",
+    "characterId": null,
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-ZIP-RECOVERY"
+    ],
+    "paths": [
+      "docs/common/experiments/X-ZIP-RECOVERY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "ZIP",
+      "復元性"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-6C3C21A14BC8"
+    ],
+    "id": "MET-X-ZIP-RECOVERY-04",
+    "kind": "metrics",
+    "experimentId": "X-ZIP-RECOVERY",
+    "title": "復元確認したZIPの合計長",
+    "summary": "圧縮後の同一性を確認した22件の論理サイズ。削除量やディスク空き容量とは別。",
+    "result": "2097250755B",
+    "unit": "B",
+    "value": 2097250755,
+    "condition": "圧縮後の同一性を確認した22件の論理サイズ。削除量やディスク空き容量とは別。"
   }
 ]

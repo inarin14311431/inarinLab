@@ -39166,5 +39166,37 @@
     ],
     "category": "制作資料・所見",
     "access": "参照のみ"
+  },
+  {
+    "field": "common",
+    "version": "復元検査01",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "X-ZIP-RECOVERY"
+    ],
+    "paths": [
+      "docs/REFERENCES.md"
+    ],
+    "urls": [],
+    "tags": [
+      "ZIP",
+      "復元性"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "id": "REF-6C3C21A14BC8",
+    "kind": "references",
+    "title": "展開先の全要素と再構築ZIPの照合表（復元検査01）",
+    "summary": "研究用と配布用のZIPについて、メンバー名、方式、サイズ、SHA-256と展開位置を照合したローカルの検査表。",
+    "result": "照合表と復元情報を非公開保存。",
+    "access": "参照のみ",
+    "category": "検査記録"
   }
 ]

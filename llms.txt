@@ -1,0 +1,48 @@
+# いなりんラボ | Inarin Lab
+
+> 稲荷秋による、一枚絵を動くキャラクターにするための研究。高可動2Dのパーツ分離・描画、3D・VRMの造形と表情、両者で共通する投影や揺れの検証を扱う。失敗と未確認事項も記録している。
+
+## どこから読むか
+
+- [公開版の目次](https://inarin-lab.ripplinglake32.chatgpt.site/ai.html) — 分野別の分割本文、キャラクター、優先課題。JavaScript不要。
+- [記録別の索引JSON](https://inarin-lab.ripplinglake32.chatgpt.site/ai/index.json) — 研究IDから分割本文と原文に直接移動できる。
+- [公開版の全文](https://inarin-lab.ripplinglake32.chatgpt.site/llms-full.txt) — 全研究の本文、測定条件、手引き、課題、公開リンク付き出典。長文のため途中で切れる場合は分割本文を使う。
+- [公開版のJSON](https://inarin-lab.ripplinglake32.chatgpt.site/research.json) — サイト用に選んだ項目。head が公開元のコミット。lead は閲覧用の要約。
+- [最新の研究索引](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/INDEX.md) — GitHub main が正本。サイトは公開時点の写しで、更新時期が異なることがある。
+
+## 代表的な検証
+
+- TSU-90 — ツツジが水から人の姿になる間の鼻下の影だけを調整。[動画と記録](https://inarin-lab.ripplinglake32.chatgpt.site/#item/TSU-90)
+- L2-MUL-H03 → L2-MUL-H04 — 原画を残す領域と全体の再合成は別に調べる。フードを外したときの穴が減っても、通常表示の差は増えた。
+- X-E10-DEPTH — 斜めの見本を何方向外すかで、形状を補間する方式と奥行きを推定する方式の優劣が変わる。
+- TSU-96 — まつ毛の交差を修正。真上に近い視点とまばたきの途中に課題が残る。
+- X-STRAND — 髪の揺れを異なる更新頻度で比較。根元のずれと毛先の差を分けて測る。
+
+## 調査の進め方
+
+1. 分野と characterId で絞り、版と研究日を照合する。登録日や番号だけから新旧や採用を推定しない。キャラクター固有の結果と一般化できる手法を分ける。
+2. experiments.id を起点に metricIds と metrics.id を照合し、experimentId を確認する。relatedResearchIds は関連する研究のID。paths から元の記録へ戻る。論文や実装は references の原典、確認範囲、利用条件も見る。
+3. status は複数可。実装済みは存在、実測結果は計測記録、検証済みは特定条件での確認。採否は decision、適用範囲は method・environment・result と照合する。regressed・issues・next も読む。研究時点の問題が現在も残るかは課題台帳で調べる。
+4. 報告時には研究ID・版・対象・条件・単位・根拠・未確認範囲を併記する。未確認、未測定、記録なしをゼロや合格として扱わない。失敗例の再試験では変えた条件と対照を明示する。
+
+## 原典と更新手順
+- [編集ルール](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/AGENTS.md)
+- [研究計画](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/ROADMAP.md)
+- [未解決課題](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/ISSUES.md)
+- [定期技術調査](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/research/INDEX.md)
+- [収録範囲と欠落](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/INVENTORY.md)
+- [制作手引き](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/MANUALS.md)
+- [2Dの人物別履歴](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/live2d/characters/README.md)
+- [3Dの人物別履歴](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/3d/characters/README.md)
+- [共通技術](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/common/README.md)
+- [台帳の仕様と判定](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/README.md)
+- [研究記録](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/experiments.json)
+- [人物](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/characters.json)
+- [測定指標](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/metrics.json)
+- [課題](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/issues.json)
+- [手引き](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/manuals.json)
+- [出典一覧](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/references.json)
+- [スキーマ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/data/schema.json)
+- [利用条件](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/RIGHTS.md)
+
+研究成果・独自の制作手順・測定データは CC0 1.0。キャラクターの創作的表現、画像・映像・モデル等の素材、ソースコード、第三者資料は対象外。詳細は RIGHTS.md を参照。

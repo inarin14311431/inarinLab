@@ -2,7 +2,7 @@
 
 一枚絵から動くキャラクターを作る過程で、何を試し、何が崩れ、どの条件で改善したかを記録しています。2Dモデルと3Dモデルを別々に追い、投影、遮蔽、形状の計測で両方の結果を照合します。
 
-**[公開サイト](https://inarin-lab.ripplinglake32.chatgpt.site)**　[利用条件](RIGHTS.md)
+**[公開サイト](https://inarin-lab.ripplinglake32.chatgpt.site)**　[AI向けの読み方](llms.txt)　[公開版の分割索引](https://inarin-lab.ripplinglake32.chatgpt.site/ai.html)　[利用条件](RIGHTS.md)
 
 研究成果・独自の制作手順・測定データは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で利用できます。キャラクターの創作的な表現、画像・映像・モデル等の素材、ソースコード、第三者の資料は対象外です。[適用範囲と権利表記](RIGHTS.md)をご覧ください。
 

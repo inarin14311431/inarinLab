@@ -1,5 +1,7 @@
 # InarinLab で研究する際のルール
 
+全体像と分割本文へのリンクは [AI向けの読み方](llms.txt) を参照。作業時は現在のブランチの台帳を基準にする。
+
 ## 開始と記録
 
 1. 着手前に [INDEX](INDEX.md)、対象分野のREADME、該当キャラクターの版別履歴、[未解決課題](docs/ISSUES.md)を読む。外部調査は [定期調査](docs/research/INDEX.md) からたどる。

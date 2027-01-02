@@ -27692,5 +27692,161 @@
     "unit": "件",
     "condition": "13パス中12件は同じSHA-256、残る1件は両時点とも元のパスにファイルがない。相対パスを解決した上で重複排除。",
     "value": 0
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-TURN-QA"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-TURN-QA.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-TURN-QA"
+    ],
+    "id": "MET-TSU-TURN-QA-01",
+    "kind": "metrics",
+    "experimentId": "TSU-TURN-QA",
+    "title": "区間補間の調査画像",
+    "summary": "2Dの区間・半周・広域処理と、メッシュの基準生成、全周ガイドおよび残差の一時srcとoutにある番号付きPNG。",
+    "result": "1133件",
+    "unit": "件",
+    "value": 1133,
+    "condition": "2Dの区間・半周・広域処理と、メッシュの基準生成、全周ガイドおよび残差の一時srcとoutにある番号付きPNG。"
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-TURN-QA"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-TURN-QA.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-TURN-QA"
+    ],
+    "id": "MET-TSU-TURN-QA-02",
+    "kind": "metrics",
+    "experimentId": "TSU-TURN-QA",
+    "title": "区間外に保持元がある一致画像",
+    "summary": "同じ作業ツリーの検査フォルダで、一時入出力以外のPNGとサイズとSHA-256が一致。",
+    "result": "784件",
+    "unit": "件",
+    "value": 784,
+    "condition": "同じ作業ツリーの検査フォルダで、一時入出力以外のPNGとサイズとSHA-256が一致。"
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-TURN-QA"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-TURN-QA.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-TURN-QA"
+    ],
+    "id": "MET-TSU-TURN-QA-03",
+    "kind": "metrics",
+    "experimentId": "TSU-TURN-QA",
+    "title": "一時領域内だけで一致する余分な画像",
+    "summary": "調査対象の一時領域に同一内容しかない組は各組の先頭を残して計数。外に一致する784件を含まない。",
+    "result": "286件",
+    "unit": "件",
+    "value": 286,
+    "condition": "調査対象の一時領域に同一内容しかない組は各組の先頭を残して計数。外に一致する784件を含まない。"
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-TURN-QA"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-TURN-QA.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-TURN-QA"
+    ],
+    "id": "MET-TSU-TURN-QA-04",
+    "kind": "metrics",
+    "experimentId": "TSU-TURN-QA",
+    "title": "別途保護した一時領域内の保持元",
+    "summary": "同じ一時領域の別コマを復元するため、上書き前に独立保管した画像の実体数。",
+    "result": "20件",
+    "unit": "件",
+    "value": 20,
+    "condition": "同じ一時領域の別コマを復元するため、上書き前に独立保管した画像の実体数。"
   }
 ]

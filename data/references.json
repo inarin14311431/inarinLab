@@ -39231,5 +39231,38 @@
     "result": "端末固有の情報と原本は非公開。",
     "access": "参照のみ",
     "category": "検査記録"
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-TURN-QA"
+    ],
+    "paths": [
+      "docs/REFERENCES.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "id": "REF-TSU-TURN-QA",
+    "kind": "references",
+    "title": "ツツジの頭部回転に使ったRIFE入出力と保存元の対応表",
+    "summary": "補間処理、保持する連番、旧試験コピーの復元検査。パスとハッシュの一覧は非公開。",
+    "result": "各組で長さとSHA-256を照合。",
+    "access": "参照のみ",
+    "category": "検査記録"
   }
 ]

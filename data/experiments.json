@@ -33978,5 +33978,64 @@
     "evidence": [
       "モデルの構造検査とBlender開封、参照パスの二時点比較"
     ]
+  },
+  {
+    "field": "3d",
+    "version": "TURN 復元検査",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果",
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-TSU-TURN-QA-01",
+      "MET-TSU-TURN-QA-02",
+      "MET-TSU-TURN-QA-03",
+      "MET-TSU-TURN-QA-04"
+    ],
+    "relatedResearchIds": [
+      "TSU-TURN-01",
+      "TSU-TURN-04",
+      "TSU-TURN-05",
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-TURN-QA.md"
+    ],
+    "urls": [],
+    "tags": [
+      "RIFE",
+      "部分再生成",
+      "連番"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-TURN-QA"
+    ],
+    "id": "TSU-TURN-QA",
+    "kind": "experiments",
+    "title": "補間の一時画像と停止画・再生に使う連番の境界",
+    "summary": "RIFEの一時PNG 1,133件から復元元が確認できる重複1,070件を選別した。再生用の連番と案内画像は別に扱う。",
+    "purpose": "後続の再生と再検査を維持しながら一時出力を減らす。",
+    "problem": "隣接する同一画像には、再生時間を保つコマと補間器だけが使う重複が混在する。再実行で保持元自体が上書きされる場合もある。",
+    "method": "turn2d.cjs、turnmesh/baseline.cjs、turn360/guides.cjs と refine.cjs のコピー元と先を追跡。対象名を限定し、保持元とサイズ・SHA-256を再計算。復元元が別の整理対象でないことを確認。",
+    "environment": "Windows、Node.js、RIFE、Python。既存データの照合。GPUでの再描画は行っていない。",
+    "implementation": "各区間のsrcとoutへの書込後、必要な番号だけが別の連番にコピーされる。複数の候補が同じ場合は一時領域の外にある保持元を優先する。一時領域内だけに残る保持元は復元表とともに別保管した。",
+    "result": "2Dの418件、メッシュ基準の126件、全周補間の526件は保持元から取得したバイト列と一致。残る63件は維持する。128枚の頭部回転、256枚の一周と髪の流れ、位置合わせとその基準各59枚、ガイド99枚と補正42枚は対象外。",
+    "improved": "区間ごとの一時コピーと、表示と後続工程に必要な同一画像を分けられた。",
+    "regressed": "未測定",
+    "analysis": "同じSHA-256でも異なるフレーム番号は同じ役割を意味しない。途中工程で使うベースやガイドを消すと停止時の表示や後続補間が壊れ得る。",
+    "decision": "一時領域で役割の終わった完全一致分だけを整理候補とし、元絵、タイミング、出力連番、ログとモデルを維持する。",
+    "issues": "GPUと補間器の版を跨いだ再生成の同一性は未確認。",
+    "next": "以後は補間処理が返すフレームごとに転記先を記録し、確認後に一時出力を整理する。再実行前に保持元が変化していないことを再確認する。",
+    "media": [],
+    "evidence": [
+      "保存済み補間コードの入出力追跡、一致画像と保持元の読込・復元検査"
+    ]
   }
 ]

@@ -854,7 +854,8 @@
       "X-SCALP",
       "TSU-FILM-BASE",
       "TSU-FILM-08",
-      "TSU-FILM-09"
+      "TSU-FILM-09",
+      "TSU-TURN-QA"
     ],
     "paths": [
       "docs/3d/characters/README.md",

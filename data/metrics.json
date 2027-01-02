@@ -26315,5 +26315,1035 @@
     "condition": "ライラ R37・今回Lyra_master_R37.psdのPSDレイヤー情報部を読取。2048×2048、非表示含む。画像品質の検証は含まない。",
     "unit": "層",
     "value": 185
+  },
+  {
+    "id": "MET-TSU-FILM-BASE-01",
+    "kind": "metrics",
+    "title": "初期演出版の復号枚数",
+    "field": "3d",
+    "version": "初期演出・Action・Tide",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "192フレーム",
+    "summary": "2027-01-02、Tsutsuji.mp4、24 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。framesのJPEGは0から連番の抜けがないことを確認。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-BASE.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-F617C41D16CB",
+      "REF-080341C8EEB5",
+      "REF-209BAA3F3D25",
+      "REF-106AF86CAE32",
+      "REF-A0B16A41EFE4",
+      "REF-70E8D89BD398",
+      "REF-FF886AEE3A7A",
+      "REF-BA67D06E283E",
+      "REF-005B8063DFEE",
+      "REF-2064054D4A4A",
+      "REF-68FB834F4780",
+      "REF-218DA932EEA6"
+    ],
+    "experimentId": "TSU-FILM-BASE",
+    "condition": "2027-01-02、Tsutsuji.mp4、24 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。framesのJPEGは0から連番の抜けがないことを確認。",
+    "unit": "フレーム",
+    "value": 192
+  },
+  {
+    "id": "MET-TSU-FILM-BASE-02",
+    "kind": "metrics",
+    "title": "Action版の復号枚数",
+    "field": "3d",
+    "version": "初期演出・Action・Tide",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "216フレーム",
+    "summary": "2027-01-02、Tsutsuji_Action.mp4、24 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。actionFramesのJPEGは0から連番の抜けがないことを確認。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-BASE.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-F617C41D16CB",
+      "REF-080341C8EEB5",
+      "REF-209BAA3F3D25",
+      "REF-106AF86CAE32",
+      "REF-A0B16A41EFE4",
+      "REF-70E8D89BD398",
+      "REF-FF886AEE3A7A",
+      "REF-BA67D06E283E",
+      "REF-005B8063DFEE",
+      "REF-2064054D4A4A",
+      "REF-68FB834F4780",
+      "REF-218DA932EEA6"
+    ],
+    "experimentId": "TSU-FILM-BASE",
+    "condition": "2027-01-02、Tsutsuji_Action.mp4、24 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。actionFramesのJPEGは0から連番の抜けがないことを確認。",
+    "unit": "フレーム",
+    "value": 216
+  },
+  {
+    "id": "MET-TSU-FILM-BASE-03",
+    "kind": "metrics",
+    "title": "Tide版の復号枚数",
+    "field": "3d",
+    "version": "初期演出・Action・Tide",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "450フレーム",
+    "summary": "2027-01-02、Tide/Tsutsuji_Tide.mp4、30 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。Tide/framesのJPEGは0から連番の抜けがないことを確認。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-BASE.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-F617C41D16CB",
+      "REF-080341C8EEB5",
+      "REF-209BAA3F3D25",
+      "REF-106AF86CAE32",
+      "REF-A0B16A41EFE4",
+      "REF-70E8D89BD398",
+      "REF-FF886AEE3A7A",
+      "REF-BA67D06E283E",
+      "REF-005B8063DFEE",
+      "REF-2064054D4A4A",
+      "REF-68FB834F4780",
+      "REF-218DA932EEA6"
+    ],
+    "experimentId": "TSU-FILM-BASE",
+    "condition": "2027-01-02、Tide/Tsutsuji_Tide.mp4、30 fps、1280×720、FFmpeg N-92722 -xerror、全編をnull出力。Tide/framesのJPEGは0から連番の抜けがないことを確認。",
+    "unit": "フレーム",
+    "value": 450
+  },
+  {
+    "id": "MET-TSU-FILM-08-01",
+    "kind": "metrics",
+    "title": "旧版と同じ連番画像",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "1088枚",
+    "summary": "2027-01-02 再監査。V7とV8のshots配下の0〜1199番のJPEGを同じ番号で照合。サイズとSHA-256の両方が一致した枚数。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "experimentId": "TSU-FILM-08",
+    "condition": "2027-01-02 再監査。V7とV8のshots配下の0〜1199番のJPEGを同じ番号で照合。サイズとSHA-256の両方が一致した枚数。",
+    "unit": "枚",
+    "value": 1088
+  },
+  {
+    "id": "MET-TSU-FILM-08-02",
+    "kind": "metrics",
+    "title": "旧版と同じ連番の合計バイト数",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "321959487byte",
+    "summary": "2027-01-02 再監査。V7とV8で一致した1088枚を一方の版だけ集計。論理サイズであり、削減実績ではない。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "experimentId": "TSU-FILM-08",
+    "condition": "2027-01-02 再監査。V7とV8で一致した1088枚を一方の版だけ集計。論理サイズであり、削減実績ではない。",
+    "unit": "byte",
+    "value": 321959487
+  },
+  {
+    "id": "MET-TSU-FILM-08-03",
+    "kind": "metrics",
+    "title": "本編の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "1200フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_08_60fps.mp4。60 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "experimentId": "TSU-FILM-08",
+    "condition": "2027-01-02 再監査。Liquid_Edge_08_60fps.mp4。60 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 1200
+  },
+  {
+    "id": "MET-TSU-FILM-08-04",
+    "kind": "metrics",
+    "title": "モバイル版の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "600フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_08_Mobile.mp4。30 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "experimentId": "TSU-FILM-08",
+    "condition": "2027-01-02 再監査。Liquid_Edge_08_Mobile.mp4。30 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 600
+  },
+  {
+    "id": "MET-TSU-FILM-08-05",
+    "kind": "metrics",
+    "title": "スロー版の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "156フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_08_Bullet_Slow.mp4。30 fps、5.2秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "experimentId": "TSU-FILM-08",
+    "condition": "2027-01-02 再監査。Liquid_Edge_08_Bullet_Slow.mp4。30 fps、5.2秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 156
+  },
+  {
+    "id": "MET-TSU-FILM-09-01",
+    "kind": "metrics",
+    "title": "旧版と同じ連番画像",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "1141枚",
+    "summary": "2027-01-02 再監査。V8とV9のshots配下の0〜1199番のJPEGを同じ番号で照合。サイズとSHA-256の両方が一致した枚数。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "experimentId": "TSU-FILM-09",
+    "condition": "2027-01-02 再監査。V8とV9のshots配下の0〜1199番のJPEGを同じ番号で照合。サイズとSHA-256の両方が一致した枚数。",
+    "unit": "枚",
+    "value": 1141
+  },
+  {
+    "id": "MET-TSU-FILM-09-02",
+    "kind": "metrics",
+    "title": "旧版と同じ連番の合計バイト数",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "335540334byte",
+    "summary": "2027-01-02 再監査。V8とV9で一致した1141枚を一方の版だけ集計。論理サイズであり、削減実績ではない。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "experimentId": "TSU-FILM-09",
+    "condition": "2027-01-02 再監査。V8とV9で一致した1141枚を一方の版だけ集計。論理サイズであり、削減実績ではない。",
+    "unit": "byte",
+    "value": 335540334
+  },
+  {
+    "id": "MET-TSU-FILM-09-03",
+    "kind": "metrics",
+    "title": "本編の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "1200フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_09_60fps.mp4。60 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "experimentId": "TSU-FILM-09",
+    "condition": "2027-01-02 再監査。Liquid_Edge_09_60fps.mp4。60 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 1200
+  },
+  {
+    "id": "MET-TSU-FILM-09-04",
+    "kind": "metrics",
+    "title": "モバイル版の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "600フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_09_Mobile.mp4。30 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "experimentId": "TSU-FILM-09",
+    "condition": "2027-01-02 再監査。Liquid_Edge_09_Mobile.mp4。30 fps、20秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 600
+  },
+  {
+    "id": "MET-TSU-FILM-09-05",
+    "kind": "metrics",
+    "title": "スロー版の復号枚数",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "168フレーム",
+    "summary": "2027-01-02 再監査。Liquid_Edge_09_Impact_Slow.mp4。30 fps、5.6秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "experimentId": "TSU-FILM-09",
+    "condition": "2027-01-02 再監査。Liquid_Edge_09_Impact_Slow.mp4。30 fps、5.6秒。FFmpeg N-92722、-xerror、全編をnull出力。",
+    "unit": "フレーム",
+    "value": 168
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-01",
+    "kind": "metrics",
+    "title": "再読込したP2D",
+    "summary": "M06、M09〜M23の単体P2D。付属ZIP内の複製は除外",
+    "result": "16点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "M06、M09〜M23の単体P2D。付属ZIP内の複製は除外",
+    "unit": "点",
+    "value": 16
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-02",
+    "kind": "metrics",
+    "title": "復号した画像",
+    "summary": "16版のlayersとviewsの延べ件数。版をまたぐ再利用素材を含む",
+    "result": "1273点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "16版のlayersとviewsの延べ件数。版をまたぐ再利用素材を含む",
+    "unit": "点",
+    "value": 1273
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-03",
+    "kind": "metrics",
+    "title": "通常レイヤーの画像",
+    "summary": "16版のlayers配列。WebP 863点とPNG 280点",
+    "result": "1143点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "16版のlayers配列。WebP 863点とPNG 280点",
+    "unit": "点",
+    "value": 1143
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-04",
+    "kind": "metrics",
+    "title": "方向別の補助画像",
+    "summary": "16版のviews配列。WebP 83点とPNG 47点",
+    "result": "130点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "16版のviews配列。WebP 83点とPNG 47点",
+    "unit": "点",
+    "value": 130
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-05",
+    "kind": "metrics",
+    "title": "WebP",
+    "summary": "16版のlayersとviewsを復号し、MIMEと実形式を照合",
+    "result": "946点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "16版のlayersとviewsを復号し、MIMEと実形式を照合",
+    "unit": "点",
+    "value": 946
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-06",
+    "kind": "metrics",
+    "title": "PNG",
+    "summary": "16版のlayersとviewsを復号し、MIMEと実形式を照合",
+    "result": "327点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "16版のlayersとviewsを復号し、MIMEと実形式を照合",
+    "unit": "点",
+    "value": 327
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-07",
+    "kind": "metrics",
+    "title": "等倍の埋め込み画像",
+    "summary": "格納幅・高さが配置用のw・hと一致する画像。WebP 946点とPNG 28点",
+    "result": "974点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "格納幅・高さが配置用のw・hと一致する画像。WebP 946点とPNG 28点",
+    "unit": "点",
+    "value": 974
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-08",
+    "kind": "metrics",
+    "title": "2倍の埋め込み画像",
+    "summary": "格納幅・高さが配置用のw・hの各2倍。M21〜M23のlayersに各28点",
+    "result": "84点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "格納幅・高さが配置用のw・hの各2倍。M21〜M23のlayersに各28点",
+    "unit": "点",
+    "value": 84
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "計測値"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "MET-P2D-AUDIT-MEIMEI-09",
+    "kind": "metrics",
+    "title": "4倍の埋め込み画像",
+    "summary": "格納幅・高さが配置用のw・hの各4倍。M17〜M23のlayersに計168点、M19〜M23のviewsに計47点",
+    "result": "215点",
+    "experimentId": "P2D-AUDIT-MEIMEI",
+    "condition": "格納幅・高さが配置用のw・hの各4倍。M17〜M23のlayersに計168点、M19〜M23のviewsに計47点",
+    "unit": "点",
+    "value": 215
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": "CH-KAGACHI",
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "urls": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8C376B3875B7"
+    ],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
+    "paths": [
+      "docs/3d/experiments/KAG-V01-14.md",
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "MET-KAG-V01-14-01",
+    "kind": "metrics",
+    "title": "初期VRMファイル数",
+    "status": [
+      "実測結果"
+    ],
+    "value": 29,
+    "unit": "件",
+    "condition": "版名がカガチv1〜v14のVRM 1.0。派生版と完全一致のファイルを含む。",
+    "summary": "版名がカガチv1〜v14のVRM 1.0。派生版と完全一致のファイルを含む。",
+    "result": "29件",
+    "tags": [
+      "計測値"
+    ],
+    "experimentId": "KAG-V01-14"
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": "CH-KAGACHI",
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "urls": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8C376B3875B7"
+    ],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
+    "paths": [
+      "docs/3d/experiments/KAG-V01-14.md",
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "MET-KAG-V01-14-02",
+    "kind": "metrics",
+    "title": "内容の異なるVRM数",
+    "status": [
+      "実測結果"
+    ],
+    "value": 28,
+    "unit": "件",
+    "condition": "初期29ファイルでファイル長とSHA-256が一致するものを1件にまとめた件数。",
+    "summary": "初期29ファイルでファイル長とSHA-256が一致するものを1件にまとめた件数。",
+    "result": "28件",
+    "tags": [
+      "計測値"
+    ],
+    "experimentId": "KAG-V01-14"
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": "CH-KAGACHI",
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "urls": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8C376B3875B7"
+    ],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
+    "paths": [
+      "docs/3d/experiments/KAG-V01-14.md",
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "MET-KAG-V01-14-03",
+    "kind": "metrics",
+    "title": "v10_fからv10_gへのファイル縮小量",
+    "status": [
+      "実測結果"
+    ],
+    "value": 26434572,
+    "unit": "バイト",
+    "condition": "v10_fの63,626,336バイトからv10_gの37,191,764バイトを引いた値。ディスクの解放量とは区別。",
+    "summary": "v10_fの63,626,336バイトからv10_gの37,191,764バイトを引いた値。ディスクの解放量とは区別。",
+    "result": "26434572バイト",
+    "tags": [
+      "計測値"
+    ],
+    "experimentId": "KAG-V01-14"
   }
 ]

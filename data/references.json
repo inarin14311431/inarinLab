@@ -38261,7 +38261,7 @@
   {
     "id": "REF-879631FF28D5",
     "kind": "references",
-    "title": "カガチ v14以前・v18a の実VRM",
+    "title": "カガチ v18a の実VRM",
     "field": "3d",
     "version": "未確認",
     "characterId": null,
@@ -38272,10 +38272,12 @@
     "updatedAt": "2027-01-02",
     "researchDate": "未確認",
     "result": "未確認",
-    "summary": "原本未確認。",
+    "summary": "初回未収集のv14以前は KAG-V01-14 で再確認。v18a 名義の原本は未確認。",
     "priority": "未確認",
     "metricIds": [],
-    "relatedResearchIds": [],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
     "paths": [
       "docs/REFERENCES.md"
     ],
@@ -38315,5 +38317,854 @@
     "sourceIds": [],
     "access": "未収集",
     "category": "未収集"
+  },
+  {
+    "id": "REF-F617C41D16CB",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tsutsuji.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-080341C8EEB5",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tsutsuji_Action.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-209BAA3F3D25",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tide/Tsutsuji_Tide.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-106AF86CAE32",
+    "kind": "references",
+    "title": "TsutsujiFilm/original.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-A0B16A41EFE4",
+    "kind": "references",
+    "title": "TsutsujiFilm/original.js",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-70E8D89BD398",
+    "kind": "references",
+    "title": "TsutsujiFilm/index.html",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-FF886AEE3A7A",
+    "kind": "references",
+    "title": "TsutsujiFilm/film.js",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-BA67D06E283E",
+    "kind": "references",
+    "title": "TsutsujiFilm/run.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-005B8063DFEE",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tide/timing.py",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2064054D4A4A",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tide/motion.json",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-68FB834F4780",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tide/build.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-218DA932EEA6",
+    "kind": "references",
+    "title": "TsutsujiFilm/Tide/run.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-BASE"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-C102E7BD5037",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V8/Liquid_Edge_08_60fps.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-58BAFC128FCB",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V8/Liquid_Edge_08_Mobile.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-59DA1F602898",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V8/Liquid_Edge_08_Bullet_Slow.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-ECADFAA98A96",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/build8.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-02309BFBC37C",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/game8.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-8145DFDF1DC3",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/event8.js",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-69673C5A1215",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/v8_closeup.ps1",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-08"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2BF0A3916882",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V9/Liquid_Edge_09_60fps.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-95DF8371FA67",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V9/Liquid_Edge_09_Mobile.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-006A15826C95",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/V9/Liquid_Edge_09_Impact_Slow.mp4",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-2733E9F74DA0",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/build9.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-E31BB819DDCF",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/game9.cjs",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-13723733EF43",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/impact9.js",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "id": "REF-007FFBF4E026",
+    "kind": "references",
+    "title": "TsutsujiStudio/Neon/v9_closeup.ps1",
+    "field": "3d",
+    "version": "未確認",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "result": "未確認",
+    "summary": "資料名と研究上の要点のみ記録。本体の公開は保留。",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-FILM-09"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "access": "参照のみ",
+    "category": "制作資料・所見"
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": null,
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "P2D-AUDIT-MEIMEI"
+    ],
+    "paths": [
+      "docs/INVENTORY.md"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "復元",
+      "再検査"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "id": "REF-7AFAFA635D21",
+    "kind": "references",
+    "title": "メイメイ P2D1 保管分（Meimei_M06.p2d、Meimei_M09.p2d〜Meimei_M23.p2d）",
+    "access": "参照のみ",
+    "category": "制作資料・所見",
+    "summary": "版ごとの単体ファイルを読み、埋め込み画像のサイズを再検査。モデル本体は公開保留。",
+    "result": "検査対象16点のファイル名と集計だけを記録。"
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": null,
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "priority": "未確認",
+    "metricIds": [],
+    "urls": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
+    "paths": [
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "REF-8C376B3875B7",
+    "kind": "references",
+    "title": "カガチ v1〜14 のVRM 29点（派生版を含む）",
+    "summary": "原本は非公開。版名と構造の集計、当時の所見の要約のみ掲載。",
+    "result": "未確認",
+    "status": [],
+    "tags": [
+      "VRM"
+    ],
+    "category": "制作資料・所見",
+    "access": "参照のみ"
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": null,
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "未確認",
+    "priority": "未確認",
+    "metricIds": [],
+    "urls": [],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "relatedResearchIds": [
+      "KAG-V01-14"
+    ],
+    "paths": [
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "REF-660E02B6E2DD",
+    "kind": "references",
+    "title": "カガチ v1〜14 の修正指示と段階別確認記録",
+    "summary": "原本は非公開。版名と構造の集計、当時の所見の要約のみ掲載。",
+    "result": "未確認",
+    "status": [],
+    "tags": [
+      "VRM"
+    ],
+    "category": "制作資料・所見",
+    "access": "参照のみ"
   }
 ]

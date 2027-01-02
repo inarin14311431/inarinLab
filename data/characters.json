@@ -200,7 +200,8 @@
       "L2-M68",
       "X-CHEEK",
       "X-EYE",
-      "X-LATTICE"
+      "X-LATTICE",
+      "P2D-AUDIT-MEIMEI"
     ],
     "paths": [
       "docs/common/experiments/README.md",
@@ -316,7 +317,8 @@
       "KAG-V19B",
       "PSD-AUDIT-KAGACHI",
       "L2-KAG-01",
-      "L2-KAG-02"
+      "L2-KAG-02",
+      "KAG-V01-14"
     ],
     "paths": [
       "docs/3d/characters/README.md",
@@ -849,7 +851,10 @@
       "TSU-TURN-05",
       "X-ANGLE",
       "X-LAYER",
-      "X-SCALP"
+      "X-SCALP",
+      "TSU-FILM-BASE",
+      "TSU-FILM-08",
+      "TSU-FILM-09"
     ],
     "paths": [
       "docs/3d/characters/README.md",

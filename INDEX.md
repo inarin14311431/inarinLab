@@ -6,13 +6,13 @@
 
 | 分野 | 記録数 | 記録一覧 | キャラクター履歴 |
 |---|---|---|---|
-| [Live2D・高可動2D](docs/live2d/README.md) | 302 | [検証と実装](docs/live2d/experiments/README.md) | [版別](docs/live2d/characters/README.md) |
-| [3Dモデル・VRM](docs/3d/README.md) | 254 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
+| [Live2D・高可動2D](docs/live2d/README.md) | 303 | [検証と実装](docs/live2d/experiments/README.md) | [版別](docs/live2d/characters/README.md) |
+| [3Dモデル・VRM](docs/3d/README.md) | 258 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
 | [2D・3D共通](docs/common/README.md) | 27 | [検証と実装](docs/common/experiments/README.md) | 分野横断 |
 
-研究・実装記録 583 件のうち、実測結果または検証済みの分類で結果本文があるものは 312 件。数値は 678 項目。キャラクター 16 件、優先課題 22 件。
+研究・実装記録 588 件のうち、実測結果または検証済みの分類で結果本文があるものは 317 件。数値は 703 項目。キャラクター 16 件、優先課題 22 件。
 
-出典 1217 件（公開 154 件、名称・要約のみ 1063 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
+出典 1246 件（公開 154 件、名称・要約のみ 1092 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
 
 [収集範囲・件数の定義](docs/INVENTORY.md) · [手引き](docs/MANUALS.md) · [参考資料](docs/REFERENCES.md) · [定期調査](docs/research/INDEX.md) · [旧結論と再試験](archive/README.md) · [JSONの使い方](data/README.md)
 
@@ -27,9 +27,9 @@
 | 対象 | 別名 | 分野 | 研究件数 | 各系列の入口 |
 |---|---|---|---|---|
 | アリサエマ | アリサエマ・トリフィラム | common・live2d | 76 | [X-ANCHOR](docs/common/experiments/X-ANCHOR.md)、[L2-A01](docs/live2d/experiments/L2-A01.md) |
-| メイメイ | 記録なし | common・live2d | 73 | [X-CHEEK](docs/common/experiments/X-CHEEK.md)、[L2-MBASE](docs/live2d/experiments/L2-MBASE.md) |
+| メイメイ | 記録なし | common・live2d | 74 | [X-CHEEK](docs/common/experiments/X-CHEEK.md)、[L2-MBASE](docs/live2d/experiments/L2-MBASE.md) |
 | シラモ | 白雲、シラモ（白雲） | common・live2d | 27 | [X-STRAND](docs/common/experiments/X-STRAND.md)、[L2-S01](docs/live2d/experiments/L2-S01.md) |
-| カガチ | 記録なし | 3d・common・live2d | 16 | [KAG-01](docs/3d/experiments/KAG-01.md)、[PSD-AUDIT-KAGACHI](docs/common/experiments/PSD-AUDIT-KAGACHI.md)、[L2-KAG-01](docs/live2d/experiments/L2-KAG-01.md) |
+| カガチ | 記録なし | 3d・common・live2d | 17 | [KAG-01](docs/3d/experiments/KAG-01.md)、[PSD-AUDIT-KAGACHI](docs/common/experiments/PSD-AUDIT-KAGACHI.md)、[L2-KAG-01](docs/live2d/experiments/L2-KAG-01.md) |
 | カンナ | 記録なし | common・live2d | 8 | [PSD-AUDIT-KANNA](docs/common/experiments/PSD-AUDIT-KANNA.md)、[L2-E10](docs/live2d/experiments/L2-E10.md) |
 | マコ | 記録なし | 3d・live2d | 61 | [3D-MAKO-BASE](docs/3d/experiments/3D-MAKO-BASE.md)、[L2-MAK-PSD](docs/live2d/experiments/L2-MAK-PSD.md) |
 | ライラ | 記録なし | common・live2d | 46 | [PSD-AUDIT-LYRA17](docs/common/experiments/PSD-AUDIT-LYRA17.md)、[L2-E16](docs/live2d/experiments/L2-E16.md) |
@@ -37,7 +37,7 @@
 | マルベリ | 記録なし | common・live2d | 9 | [PSD-AUDIT-H4MASK](docs/common/experiments/PSD-AUDIT-H4MASK.md)、[L2-MUL-E03](docs/live2d/experiments/L2-MUL-E03.md) |
 | マドカ | 記録なし | live2d | 1 | [L2-MAD-PSD](docs/live2d/experiments/L2-MAD-PSD.md) |
 | シュユ | 記録なし | common・live2d | 16 | [COM-FACE](docs/common/experiments/COM-FACE.md)、[L2-SHU-S01](docs/live2d/experiments/L2-SHU-S01.md) |
-| ツツジ | 記録なし | 3d・common | 114 | [3D-TSU-VRM-91](docs/3d/experiments/3D-TSU-VRM-91.md)、[X-ANGLE](docs/common/experiments/X-ANGLE.md) |
+| ツツジ | 記録なし | 3d・common | 117 | [3D-TSU-VRM-91](docs/3d/experiments/3D-TSU-VRM-91.md)、[X-ANGLE](docs/common/experiments/X-ANGLE.md) |
 | マジカル☆コスモ シブキ | シブキ、紫福（シブキ） | 3d | 10 | [3D-SHIBUKI-BASE](docs/3d/experiments/3D-SHIBUKI-BASE.md) |
 | Pulque | プルケ | 3d | 8 | [3D-PULQUE-0](docs/3d/experiments/3D-PULQUE-0.md) |
 | プルエカ | 金髪の天使（制作時の仮称） | 3d | 14 | [PUR-00](docs/3d/experiments/PUR-00.md) |

@@ -1,5 +1,11 @@
 # 変更履歴
 
+## 2027-01-02　制作データの復元性を検査
+
+- [メイメイのP2D](docs/live2d/experiments/P2D-AUDIT-MEIMEI.md)で高精細な格納画像を検出。[読込検査](tools/live2d/p2d_audit.py)を追加。
+- [カガチ v1〜14](docs/3d/evaluation/kagachi-v01-14.md)を再確認。同容量でも内容の異なる版を識別した。
+- ツツジの[初期短編](docs/3d/experiments/TSU-FILM-BASE.md)、[V8](docs/3d/experiments/TSU-FILM-08.md)、[V9](docs/3d/experiments/TSU-FILM-09.md)で既存媒体を復号。生成処理だけでは埋まらない区間と、保持する旧版の依存を記録した。
+
 ## 2027-01-02　版ごとの目的と判断根拠を追補
 
 - 制作時の会話、メモ、検証記録、公開コミットを照合し、[3Dの版別履歴](docs/3d/characters/README.md)と[共通実験](docs/common/experiments/README.md)の計215件に目的や背景、実装、改善・失敗の理由を補足。初回集約時の数値・判定と研究IDを維持した。

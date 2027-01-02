@@ -33498,5 +33498,367 @@
       "制作物・検査記録の要約",
       "数値の対象と条件は各指標を参照"
     ]
+  },
+  {
+    "id": "TSU-FILM-BASE",
+    "kind": "experiments",
+    "title": "初期短編の演技制御と再生成時の読込先",
+    "field": "3d",
+    "version": "初期演出・Action・Tide",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実装済み",
+      "実測結果",
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "3本のMP4は全編復号でき、各版のフレーム数は各JPEG連番数と一致。Tideの制御データは450件。初期版の起動スクリプトは現状ではAction版と同じ描画コードを読み込む。",
+    "summary": "3本のMP4は全編復号でき、各版のフレーム数は各JPEG連番数と一致。Tideの制御データは450件。初期版の起動スクリプトは現状ではAction版と同じ描画コードを読み込む。",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-TSU-FILM-BASE-01",
+      "MET-TSU-FILM-BASE-02",
+      "MET-TSU-FILM-BASE-03"
+    ],
+    "relatedResearchIds": [
+      "TSU-STUDIO",
+      "TSU-FILM-04"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-BASE.md"
+    ],
+    "urls": [],
+    "tags": [
+      "連番",
+      "復元",
+      "動画検査"
+    ],
+    "pending": [
+      "別環境での描画一致",
+      "目視による演出の確認"
+    ],
+    "recheck": [
+      "原本を保護した別ディレクトリで初期演出の読込先を明示して代表画を比較する。"
+    ],
+    "sourceIds": [
+      "REF-F617C41D16CB",
+      "REF-080341C8EEB5",
+      "REF-209BAA3F3D25",
+      "REF-106AF86CAE32",
+      "REF-A0B16A41EFE4",
+      "REF-70E8D89BD398",
+      "REF-FF886AEE3A7A",
+      "REF-BA67D06E283E",
+      "REF-005B8063DFEE",
+      "REF-2064054D4A4A",
+      "REF-68FB834F4780",
+      "REF-218DA932EEA6"
+    ],
+    "purpose": "VRMの表情と全身の演技を描く工程を、描画コードと制御データに分けて再開できるか調べる。",
+    "problem": "旧版の起動ファイルと同名の描画ファイルが残っていても、新しい描画コードを参照している場合がある。",
+    "method": "起動時のモデル、JavaScript、制御データの参照を確認し、各MP4を全編復号して対応するJPEG連番の枚数と照合した。",
+    "environment": "実機でNode.js 24.19.0、Playwright 1.66.1、Three.js 0.188.0、Blender 5.3.0を確認。検査はPython 3.15とFFmpeg N-92722。",
+    "implementation": "初期演出は表情、手の位置に追従する光球とカメラを制御。Action版は足とつま先の高さを地面に合わせ、跳躍中は補正を変える。TideはBlenderで移動・回転・沈み込み等をキー制御し、各フレームの値をJSON経由で描画へ渡す。",
+    "improved": "記録なし",
+    "regressed": "記録なし",
+    "analysis": "original.cjsはindex.htmlを配信し、HTMLはfilm.jsを指定する。初期演出のoriginal.jsを自動選択しない。出力枚数が合っても内容が再現できたとはいえない。",
+    "decision": "初期演出の連番と元スクリプトは保護。動画の復号と各版の入力関係までを検証。人による演出の採否は未確認。",
+    "issues": "最初の版は生成時の読込先を再現する必要がある。動作版VRMの差し替えでも結果が変わる。",
+    "next": "モデルを固定し、初期演出のみoriginal.jsをfilm.jsとして配信し、既存フレームと重ねて確認する。",
+    "media": [
+      "Tsutsuji.mp4",
+      "Tsutsuji_Action.mp4",
+      "Tide/Tsutsuji_Tide.mp4"
+    ],
+    "evidence": [
+      "起動スクリプト、HTML、描画コード、制御データの読解",
+      "ローカルのJPEG連番とMP4復号枚数の照合"
+    ]
+  },
+  {
+    "id": "TSU-FILM-08",
+    "kind": "experiments",
+    "title": "水化のタイミングと弾の軌道を部分改訂",
+    "field": "3d",
+    "version": "水刃乱舞 08",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実装済み",
+      "実測結果",
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "V7との同番号比較で1200枚中1088枚が一致。差は292〜403番の112枚。1280×720の本編、モバイル版、スロー版を全編復号できた。",
+    "summary": "V7との同番号比較で1200枚中1088枚が一致。差は292〜403番の112枚。1280×720の本編、モバイル版、スロー版を全編復号できた。",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-TSU-FILM-08-01",
+      "MET-TSU-FILM-08-02",
+      "MET-TSU-FILM-08-03",
+      "MET-TSU-FILM-08-04",
+      "MET-TSU-FILM-08-05"
+    ],
+    "relatedResearchIds": [
+      "TSU-FILM-07",
+      "TSU-96"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-08.md"
+    ],
+    "urls": [],
+    "tags": [
+      "連番",
+      "復元",
+      "動画検査"
+    ],
+    "pending": [
+      "目視による演出評価と実機での再生確認"
+    ],
+    "recheck": [
+      "別の空ディレクトリで再生成し、コピー元と出力の網羅性を再検証する。"
+    ],
+    "sourceIds": [
+      "REF-C102E7BD5037",
+      "REF-58BAFC128FCB",
+      "REF-59DA1F602898",
+      "REF-ECADFAA98A96",
+      "REF-02309BFBC37C",
+      "REF-8145DFDF1DC3",
+      "REF-69673C5A1215"
+    ],
+    "purpose": "一部の演出を改訂したときに、旧版から再利用した区間と新しい描画を区別し、再編集できる条件を確かめる。",
+    "problem": "単独のMP4から元の連番をビット単位で復元できない。部分生成の範囲も本編全体と異なる。",
+    "method": "制作コードのコピー範囲と描画条件を確認。前版の同番号JPEG 1200枚とバイト数、SHA-256を比較し、MP4は3種類全てで復号エラー、枚数、moovとmdatの順序を確認した。",
+    "environment": "Node.js、Playwright、Chrome、Three.js。今回の読取検査はPython 3.15とFFmpeg N-92722。",
+    "implementation": "弾の軌道、視線、飛沫、カメラを調整。build8.cjs が第7版から変更範囲外をコピーし、game8.cjs は292〜403番を描画する。スローは282番から30 fpsで書き出す。",
+    "improved": "記録なし",
+    "regressed": "記録なし",
+    "analysis": "差の範囲と部分描画の設定が一致。前後の1088枚は生成入力を兼ねるため、自動で間引くと後続の版で連番が欠ける。",
+    "decision": "連番の削除は保留。動画形式と依存関係を検査した。演出の採否は未確認。",
+    "issues": "第7版の連番を前提とする。別のGPU環境での再描画一致は未確認。",
+    "next": "第7版を保護し、空の第8版ディレクトリでコピーと部分描画の後、番号の網羅性を確認する。",
+    "media": [
+      "Liquid_Edge_08_60fps.mp4",
+      "Liquid_Edge_08_Mobile.mp4",
+      "Liquid_Edge_08_Bullet_Slow.mp4"
+    ],
+    "evidence": [
+      "既存スクリプトの読解",
+      "同番号JPEGのサイズとSHA-256の照合",
+      "FFmpegによる全編復号とMP4内のmoov先頭配置の確認"
+    ]
+  },
+  {
+    "id": "TSU-FILM-09",
+    "kind": "experiments",
+    "title": "水面と飛沫の接触に合わせてスロー映像を再構成",
+    "field": "3d",
+    "version": "水刃乱舞 09",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実装済み",
+      "実測結果",
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "result": "V8との同番号比較で1200枚中1141枚が一致。差は355〜413番の59枚。1280×720の本編、モバイル版、スロー版を全編復号できた。",
+    "summary": "V8との同番号比較で1200枚中1141枚が一致。差は355〜413番の59枚。1280×720の本編、モバイル版、スロー版を全編復号できた。",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-TSU-FILM-09-01",
+      "MET-TSU-FILM-09-02",
+      "MET-TSU-FILM-09-03",
+      "MET-TSU-FILM-09-04",
+      "MET-TSU-FILM-09-05"
+    ],
+    "relatedResearchIds": [
+      "TSU-FILM-08",
+      "TSU-96"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-FILM-09.md"
+    ],
+    "urls": [],
+    "tags": [
+      "連番",
+      "復元",
+      "動画検査"
+    ],
+    "pending": [
+      "目視による演出評価と実機での再生確認"
+    ],
+    "recheck": [
+      "別の空ディレクトリで再生成し、コピー元と出力の網羅性を再検証する。"
+    ],
+    "sourceIds": [
+      "REF-2BF0A3916882",
+      "REF-95DF8371FA67",
+      "REF-006A15826C95",
+      "REF-2733E9F74DA0",
+      "REF-E31BB819DDCF",
+      "REF-13723733EF43",
+      "REF-007FFBF4E026"
+    ],
+    "purpose": "一部の演出を改訂したときに、旧版から再利用した区間と新しい描画を区別し、再編集できる条件を確かめる。",
+    "problem": "単独のMP4から元の連番をビット単位で復元できない。部分生成の範囲も本編全体と異なる。",
+    "method": "制作コードのコピー範囲と描画条件を確認。前版の同番号JPEG 1200枚とバイト数、SHA-256を比較し、MP4は3種類全てで復号エラー、枚数、moovとmdatの順序を確認した。",
+    "environment": "Node.js、Playwright、Chrome、Three.js。今回の読取検査はPython 3.15とFFmpeg N-92722。",
+    "implementation": "衣装との交点を基準に二つの時刻を設定し、水の屈折用に背景を別描画する。スロー版では本編の半フレーム刻みに相当する別連番を使う。",
+    "improved": "記録なし",
+    "regressed": "記録なし",
+    "analysis": "実測で変わった範囲と出力条件は異なる。build9.cjs は336〜419番をコピーせず、game9.cjs は本編を352番からしか書かない。空からの作成では336〜351番が不足する。現存映像には欠落がない。",
+    "decision": "連番の削除は保留。動画形式と依存関係を検査した。演出の採否は未確認。",
+    "issues": "新規作成時に16枚の不足が予想される。スクリプトの読解による判断で、空からの再生成は未実施。",
+    "next": "別領域で不足する336〜351番を第8版の同番号から復元し、SHA-256、1200枚の連続性、スロー用168枚の存在を検査する。",
+    "media": [
+      "Liquid_Edge_09_60fps.mp4",
+      "Liquid_Edge_09_Mobile.mp4",
+      "Liquid_Edge_09_Impact_Slow.mp4"
+    ],
+    "evidence": [
+      "既存スクリプトの読解",
+      "同番号JPEGのサイズとSHA-256の照合",
+      "FFmpegによる全編復号とMP4内のmoov先頭配置の確認"
+    ]
+  },
+  {
+    "field": "live2d",
+    "version": "M06・M09〜M23",
+    "characterId": "CH-MEIMEI",
+    "status": [
+      "実測結果",
+      "検証済み"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-P2D-AUDIT-MEIMEI-01",
+      "MET-P2D-AUDIT-MEIMEI-02",
+      "MET-P2D-AUDIT-MEIMEI-03",
+      "MET-P2D-AUDIT-MEIMEI-04",
+      "MET-P2D-AUDIT-MEIMEI-05",
+      "MET-P2D-AUDIT-MEIMEI-06",
+      "MET-P2D-AUDIT-MEIMEI-07",
+      "MET-P2D-AUDIT-MEIMEI-08",
+      "MET-P2D-AUDIT-MEIMEI-09"
+    ],
+    "relatedResearchIds": [
+      "L2-M06",
+      "L2-M09",
+      "L2-M17",
+      "L2-M19",
+      "L2-M21",
+      "L2-M23",
+      "PSD-AUDIT-STRUCT"
+    ],
+    "paths": [
+      "docs/live2d/experiments/P2D-AUDIT-MEIMEI.md",
+      "tools/live2d/p2d_audit.py"
+    ],
+    "urls": [],
+    "tags": [
+      "P2D",
+      "復元",
+      "再検査"
+    ],
+    "pending": [
+      "変換後の姿勢と画素の照合"
+    ],
+    "recheck": [
+      "版別の配置寸法と格納解像度を別に記録する。"
+    ],
+    "sourceIds": [
+      "REF-7AFAFA635D21"
+    ],
+    "id": "P2D-AUDIT-MEIMEI",
+    "kind": "experiments",
+    "title": "P2Dの復元に必要な配置寸法と格納解像度の照合",
+    "summary": "16版のP2Dを独立に読み、配置用の寸法を超える解像度を持つ299点の埋め込み画像を確認。",
+    "purpose": "整理や変換で必要な高精細素材を失わないように、単体モデルの埋め込みデータを検査する。",
+    "problem": "配置用の幅と高さだけで画像を再出力すると、目や髪に用いた高精細素材の画素を失う可能性がある。",
+    "method": "メイメイのM06およびM09〜M23に残る単体P2Dを全件選択。各版のlayers、続いてviewsを順に読み、格納範囲の連続性、復号可否、MIME、配置用w・hに対する実画像寸法を照合。再利用素材も登場するたびに1点と数えた。",
+    "environment": "Python 3.15、Pillow 13.0.0、P2D1形式",
+    "implementation": "先頭4バイトのP2D1と続く4バイトのリトルエンディアン整数からJSONの終端を求めた。configとshapesの存在を確認し、JSON直後を起点にoffset・lengthで画像を取り出し、各画像をメモリ上で復号。最終データの末尾がファイル末尾と一致することも確認した。",
+    "result": "16版とも画像領域に隙間や重複がなく、1,273点を復号できた。M17〜M20では各24点のレイヤーが4倍。M21〜M23では各28点の2倍レイヤーと各24点の4倍レイヤーが共存する。方向別の補助画像にも4倍素材がある。",
+    "improved": "原稿に記載された倍率を、実際に格納された画像と配置用の寸法から検査できた。",
+    "regressed": "未測定",
+    "analysis": "保存時は配置座標と原寸画素を独立に維持する。M21〜M23で各61点の寸法差があるのは2倍と4倍の素材を格納しているため。配置寸法への一律縮小は避ける。",
+    "decision": "P2D本体と編集用PSD、制御情報を保護。高解像度の埋め込み画像を配置用の幅・高さだけから再生成できるとは判断しない。",
+    "issues": "制御点の意味、レンダラー上の姿勢再現、元PSDからの同一バイト列の再構築は未確認。",
+    "next": "変換後に格納寸法・復号画素・補助画像を再比較し、同じ姿勢で目元と毛束の拡大表示を確認する。",
+    "media": [],
+    "evidence": [
+      "保存済みの単体P2Dを再読込",
+      "埋め込み画像の機械検査。実機描画の評価は含まない"
+    ]
+  },
+  {
+    "field": "3d",
+    "version": "v1〜14",
+    "characterId": "CH-KAGACHI",
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [
+      "MET-KAG-V01-14-01",
+      "MET-KAG-V01-14-02",
+      "MET-KAG-V01-14-03"
+    ],
+    "urls": [],
+    "pending": [
+      "衣装と閉眼の斜め比較を再検証する。"
+    ],
+    "recheck": [],
+    "sourceIds": [
+      "REF-8C376B3875B7",
+      "REF-660E02B6E2DD"
+    ],
+    "relatedResearchIds": [
+      "KAG-V15",
+      "KAG-01",
+      "PUL-EYE"
+    ],
+    "paths": [
+      "docs/3d/experiments/KAG-V01-14.md",
+      "docs/3d/evaluation/kagachi-v01-14.md"
+    ],
+    "id": "KAG-V01-14",
+    "kind": "experiments",
+    "title": "カガチ v1〜14の構造変化と同容量の別版",
+    "status": [
+      "実測結果"
+    ],
+    "summary": "初期VRMを再発見し、目と口、衣装の分離、揺れ、装飾の修正履歴を後続版につないだ。",
+    "result": "29ファイルで28種類。v4とv4_aの目は同一。v5の衣装分割版とv5_dは同じ28,493,036バイトでも別内容。全版に36件の表情定義を確認。",
+    "tags": [
+      "VRM",
+      "構造検査",
+      "版間比較"
+    ],
+    "purpose": "初期制作の比較基準を特定し、容量整理で必要な版が消えるのを防ぐ。",
+    "problem": "最初の棚卸しではv14以前のVRMは未収集。名前の違いや同じ容量だけでは役割と一致を区別しにくい。",
+    "method": "2027年1月2日に保存済み各VRMの長さとSHA-256を照合し、GLB JSONのメッシュ・三角形・材質・表情・揺れを集計。当時の所見は各段階の指示と返答から区別して要約した。",
+    "environment": "Python 3.15、VRM 1.0。制作当時の日付とツールの版は未確認。",
+    "implementation": "v1〜4で目と口、v5で衣装分離と揺れ、v6〜9で口と閉眼、v10〜12で装飾、v13〜14で口周囲を追跡。版別の構造表を併記した。",
+    "improved": "当時の所見ではv8で半閉じの穴が解消。v10の作業でフリルの大きな穴と背面ケープの割れが改善。",
+    "regressed": "衣装分割後の腕上げで袖の内側に灰色が見え、膝を上げると前飾りが崩れるとの指摘。v7のまつ毛の帯の再構成は不採用。",
+    "analysis": "メッシュ数が同じでも表情変形や材質の中身は異なり得る。数値だけで修正の成功は判定しない。",
+    "decision": "旧版と依頼資料を再検証用に保護。完全一致版の削除可否は保留。",
+    "issues": "v5_f・gで衣装が直ったか、v9の斜め閉眼が改善したかは今回未確認。",
+    "next": "立位、腕上げ、膝上げで袖と前飾りを同条件で比較し、閉眼を斜め25°・40°で検査する。",
+    "media": [],
+    "evidence": [
+      "GLB構造の再集計",
+      "制作時の指示・返答の要約"
+    ]
   }
 ]

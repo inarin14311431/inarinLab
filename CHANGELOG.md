@@ -1,5 +1,11 @@
 # 変更履歴
 
+## 2027-01-02　版ごとの目的と判断根拠を追補
+
+- 制作時の会話、メモ、検証記録、公開コミットを照合し、[3Dの版別履歴](docs/3d/characters/README.md)と[共通実験](docs/common/experiments/README.md)の計215件に目的や背景、実装、改善・失敗の理由を補足。初回集約時の数値・判定と研究IDを維持した。
+- 人の所見と測定値を分け、ツツジの[表示側の補正](docs/3d/experiments/TSU-94.md)から[VRM単体の修正](docs/3d/experiments/TSU-96.md)へ移った理由を記載した。
+- [台帳の自動テスト](tools/common/test_catalog.py)に、人物IDの参照切れ、測定条件の欠落、指標の紐付け違い、自己参照を追加した。
+
 ## 2027-01-02　初回集約
 
 - [3D制作とVRMの手引き](docs/3d/README.md)、[共通技術の計測手順](docs/common/README.md)、独立検査用のツールを収録。

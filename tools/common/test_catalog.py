@@ -36,6 +36,22 @@ class CatalogTest(unittest.TestCase):
     def test_invalid_status(self):
         self.broken('experiments', lambda a: a[0].update(status=['たぶん成功']), 'たぶん成功')
 
+    def test_bad_character(self):
+        self.broken('experiments', lambda a: a[0].update(characterId='NO-CHARACTER'), 'NO-CHARACTER')
+
+    def test_missing_condition(self):
+        self.broken('metrics', lambda a: a[0].update(condition='未確認'), '条件欠落')
+
+    def test_bad_measurement_owner(self):
+        def reassign(rows):
+            old = rows[0]['experimentId']
+            rows[0]['experimentId'] = next(
+                r['id'] for r in self.data['experiments'] if r['id'] != old)
+        self.broken('metrics', reassign, '実測の所属|測定条件')
+
+    def test_self_reference(self):
+        self.broken('experiments', lambda a: a[0].update(relatedResearchIds=[a[0]['id']]), '自己参照')
+
     def test_markdown_link(self):
         with TemporaryDirectory() as tmp, patch.object(catalog, 'ROOT', Path(tmp)):
             (Path(tmp)/'INDEX.md').write_text('[検査](absent.md)', encoding='utf8')

@@ -10,6 +10,14 @@
 - [公開版のJSON](https://inarin-lab.ripplinglake32.chatgpt.site/research.json) — サイト用に選んだ項目。head が公開元のコミット。lead は閲覧用の要約。
 - [最新の研究索引](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/INDEX.md) — GitHub main が正本。サイトは公開時点の写しで、更新時期が異なることがある。
 
+## 4部門の成果
+
+- [全体まとめ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/results/README.md) — 4部門の要点、AIと作者の役割、次に読む順番。
+- [ツツジ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/results/tsutsuji/README.md) — 一枚絵からTripoを使わずに作ったVRM。断面から顔を作る手順と第96版までの転機。
+- [メイメイ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/results/meimei/README.md) — 全身の高可動2D。横顔の再構成からM68のお辞儀まで。
+- [アリサエマ](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/results/arisaema/README.md) — 上半身の高可動2D。A72までの工程と、メイメイとの8工程の比較。
+- [Live2D風エンジン](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/results/engine/README.md) — 独自形式 .p2d、3方式の比較、E52までの範囲。
+
 ## 高可動2Dの制作事例
 
 - [2人の比較](https://raw.githubusercontent.com/inarin14311431/inarinLab/main/docs/live2d/cases/README.md) — 症状別の比較、数値の条件、次に試す順序。

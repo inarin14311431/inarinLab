@@ -6,6 +6,8 @@
 
 研究成果・独自の制作手順・測定データは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で利用できます。キャラクターの創作的な表現、画像・映像・モデル等の素材、ソースコード、第三者の資料は対象外です。[適用範囲と権利表記](RIGHTS.md)をご覧ください。
 
+**[まず見る　4部門の成果](docs/results/README.md)**　[ツツジ（3D・VRM）](docs/results/tsutsuji/README.md)　[メイメイ（全身の高可動2D）](docs/results/meimei/README.md)　[アリサエマ（上半身の高可動2D）](docs/results/arisaema/README.md)　[Live2D風エンジン](docs/results/engine/README.md)
+
 **[研究索引](INDEX.md)**　[未解決課題](docs/ISSUES.md)　[次の実験](docs/ROADMAP.md)　[資料の範囲と欠落](docs/INVENTORY.md)
 
 **[メイメイとアリサエマの制作記録](docs/live2d/cases/README.md)**　横顔を描き直した[メイメイ](docs/live2d/cases/meimei.md#mei-04)と、頭骨から髪を組み直した[アリサエマ](docs/live2d/cases/arisaema.md#ari-13)。同じ症状で何を試し、どこまで改善できたかを、版ごとの測定値と人の所見で比較できます。

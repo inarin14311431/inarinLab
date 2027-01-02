@@ -1,5 +1,10 @@
 # 変更履歴
 
+## 2027-01-02　4部門の成果を追加
+
+- [全体まとめ](docs/results/README.md)と、[ツツジ](docs/results/tsutsuji/README.md)、[メイメイ](docs/results/meimei/README.md)、[アリサエマ](docs/results/arisaema/README.md)、[Live2D風エンジン](docs/results/engine/README.md)のまとめを追加。原画、比較画像、動く見本は作者の指定で掲載した。画像は[CC0の対象外](RIGHTS.md)。
+- 一部のPNGは表示用にWebPへ変換した。既存の研究記録と数値は変更していない。
+
 ## 2027-01-02　メイメイとアリサエマの制作事例
 
 - [症状別の比較](docs/live2d/cases/README.md)と、[メイメイ12章](docs/live2d/cases/meimei.md)、[アリサエマ14章](docs/live2d/cases/arisaema.md)を追加。2Dの143記録と共通技術の7記録から、各章へ戻れるようにした。

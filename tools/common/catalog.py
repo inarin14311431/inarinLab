@@ -367,7 +367,7 @@ def render(db,ids):
         return sum(x['field']==f for x in experiments)
     tested=[x for x in experiments if set(x['status']) & {'実測結果','検証済み'} and x['result'] not in MISSING]
     collected=[r for r in db['references'] if r['access']!='未収集']
-    lines=['# InarinLab 研究索引','[はじめに](README.md) · [運用](AGENTS.md) · [次に試すこと](docs/ROADMAP.md) · [未解決課題](docs/ISSUES.md) · [変更履歴](CHANGELOG.md)',
+    lines=['# InarinLab 研究索引','[はじめに](README.md) · [4部門の成果](docs/results/README.md) · [運用](AGENTS.md) · [次に試すこと](docs/ROADMAP.md) · [未解決課題](docs/ISSUES.md) · [変更履歴](CHANGELOG.md)',
            table(['分野','記録数','記録一覧','キャラクター履歴'],[[f'[{t}](docs/{f}/README.md)',count(f),f'[検証と実装](docs/{f}/experiments/README.md)',f'[版別](docs/{f}/characters/README.md)' if f!='common' else '分野横断'] for f,t in FIELDS.items()]),
            f"研究・実装記録 {len(experiments)} 件のうち、実測結果または検証済みの分類で結果本文があるものは {len(tested)} 件。数値は {len(db['metrics'])} 項目。キャラクター {len(db['characters'])} 件、優先課題 {len(db['issues'])} 件。",
            f"出典 {len(collected)} 件（公開 {sum(r['access']=='公開' for r in collected)} 件、名称・要約のみ {sum(r['access']=='参照のみ' for r in collected)} 件）。未収集台帳 {len(db['references'])-len(collected)} 件は別。手引き {len(db['manuals'])} 件は出典と重複するので加算しない。",

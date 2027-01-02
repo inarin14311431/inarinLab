@@ -2,7 +2,7 @@
 
 # InarinLab 研究索引
 
-[はじめに](README.md) · [運用](AGENTS.md) · [次に試すこと](docs/ROADMAP.md) · [未解決課題](docs/ISSUES.md) · [変更履歴](CHANGELOG.md)
+[はじめに](README.md) · [4部門の成果](docs/results/README.md) · [運用](AGENTS.md) · [次に試すこと](docs/ROADMAP.md) · [未解決課題](docs/ISSUES.md) · [変更履歴](CHANGELOG.md)
 
 | 分野 | 記録数 | 記録一覧 | キャラクター履歴 |
 |---|---|---|---|

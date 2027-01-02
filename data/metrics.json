@@ -27848,5 +27848,165 @@
     "unit": "件",
     "value": 20,
     "condition": "同じ一時領域の別コマを復元するため、上書き前に独立保管した画像の実体数。"
+  },
+  {
+    "field": "3d",
+    "version": "第94〜96版",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-VRM-REBUILD"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-VRM-REBUILD.md"
+    ],
+    "urls": [],
+    "tags": [
+      "VRM",
+      "再現性",
+      "連番",
+      "世代管理"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-VRM-REBUILD"
+    ],
+    "id": "MET-TSU-VRM-REBUILD-01",
+    "kind": "metrics",
+    "experimentId": "TSU-VRM-REBUILD",
+    "title": "限定した作業フォルダへの入力",
+    "summary": "第92版の部位定義、第93版のメッシュ入出力とVRM、各版のビルドスクリプト3本、第96版の輪郭簡略化モジュールの合計。Python実行環境は別。",
+    "result": "7件",
+    "unit": "件",
+    "value": 7,
+    "condition": "第92版の部位定義、第93版のメッシュ入出力とVRM、各版のビルドスクリプト3本、第96版の輪郭簡略化モジュールの合計。Python実行環境は別。"
+  },
+  {
+    "field": "3d",
+    "version": "第94〜96版",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-VRM-REBUILD"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-VRM-REBUILD.md"
+    ],
+    "urls": [],
+    "tags": [
+      "VRM",
+      "再現性",
+      "連番",
+      "世代管理"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-VRM-REBUILD"
+    ],
+    "id": "MET-TSU-VRM-REBUILD-02",
+    "kind": "metrics",
+    "experimentId": "TSU-VRM-REBUILD",
+    "title": "保存版と一致したVRM",
+    "summary": "旧レンダリング画像のない作業フォルダで第94・95・96版の順に生成。保存版とファイル全体のSHA-256を比較。対象3版。",
+    "result": "3件",
+    "unit": "件",
+    "value": 3,
+    "condition": "旧レンダリング画像のない作業フォルダで第94・95・96版の順に生成。保存版とファイル全体のSHA-256を比較。対象3版。"
+  },
+  {
+    "field": "3d",
+    "version": "第94〜96版",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-VRM-REBUILD"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-VRM-REBUILD.md"
+    ],
+    "urls": [],
+    "tags": [
+      "VRM",
+      "再現性",
+      "連番",
+      "世代管理"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-VRM-REBUILD"
+    ],
+    "id": "MET-TSU-VRM-REBUILD-03",
+    "kind": "metrics",
+    "experimentId": "TSU-VRM-REBUILD",
+    "title": "画像とバッファの外部URI",
+    "summary": "上記3版のGLBのJSONチャンクのimagesとbuffersを検査。各版とも画像10点をbufferViewに格納。",
+    "result": "0件",
+    "unit": "件",
+    "value": 0,
+    "condition": "上記3版のGLBのJSONチャンクのimagesとbuffersを検査。各版とも画像10点をbufferViewに格納。"
+  },
+  {
+    "field": "3d",
+    "version": "第94〜96版",
+    "characterId": "CH-TSUTSUJI",
+    "status": [
+      "実測結果"
+    ],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-VRM-REBUILD"
+    ],
+    "paths": [
+      "docs/3d/experiments/TSU-VRM-REBUILD.md"
+    ],
+    "urls": [],
+    "tags": [
+      "VRM",
+      "再現性",
+      "連番",
+      "世代管理"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [
+      "REF-TSU-VRM-REBUILD"
+    ],
+    "id": "MET-TSU-VRM-REBUILD-04",
+    "kind": "metrics",
+    "experimentId": "TSU-VRM-REBUILD",
+    "title": "全編を復号できた映像",
+    "summary": "調査範囲のツツジのMP4計196本。FFmpegで先頭の映像ストリームを最後まで復号し、エラー時に中止する設定で終了コードを確認。音声・内容の良否は未検査。",
+    "result": "196本",
+    "unit": "本",
+    "value": 196,
+    "condition": "調査範囲のツツジのMP4計196本。FFmpegで先頭の映像ストリームを最後まで復号し、エラー時に中止する設定で終了コードを確認。音声・内容の良否は未検査。"
   }
 ]

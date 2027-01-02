@@ -855,7 +855,8 @@
       "TSU-FILM-BASE",
       "TSU-FILM-08",
       "TSU-FILM-09",
-      "TSU-TURN-QA"
+      "TSU-TURN-QA",
+      "TSU-VRM-REBUILD"
     ],
     "paths": [
       "docs/3d/characters/README.md",

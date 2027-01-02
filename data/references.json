@@ -39264,5 +39264,39 @@
     "result": "各組で長さとSHA-256を照合。",
     "access": "参照のみ",
     "category": "検査記録"
+  },
+  {
+    "field": "3d",
+    "version": "第94〜96版",
+    "characterId": "CH-TSUTSUJI",
+    "status": [],
+    "createdAt": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "researchDate": "2027-01-02",
+    "priority": "未確認",
+    "metricIds": [],
+    "relatedResearchIds": [
+      "TSU-VRM-REBUILD"
+    ],
+    "paths": [
+      "docs/REFERENCES.md"
+    ],
+    "urls": [],
+    "tags": [
+      "VRM",
+      "再現性",
+      "連番",
+      "世代管理"
+    ],
+    "pending": [],
+    "recheck": [],
+    "sourceIds": [],
+    "id": "REF-TSU-VRM-REBUILD",
+    "kind": "references",
+    "title": "ツツジ第94〜96版の隔離再ビルドと旧動画の復号検査",
+    "summary": "最小構成を試した際の入力一覧、保存版と出力の照合結果、映像の復号記録。個別ファイルの情報は非公開。",
+    "result": "第93版のVRMから第94・95版を作成し、生成した第95版から第96版を作成。",
+    "access": "参照のみ",
+    "category": "検査記録"
   }
 ]

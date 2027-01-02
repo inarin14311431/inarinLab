@@ -7,12 +7,12 @@
 | 分野 | 記録数 | 記録一覧 | キャラクター履歴 |
 |---|---|---|---|
 | [Live2D・高可動2D](docs/live2d/README.md) | 303 | [検証と実装](docs/live2d/experiments/README.md) | [版別](docs/live2d/characters/README.md) |
-| [3Dモデル・VRM](docs/3d/README.md) | 260 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
+| [3Dモデル・VRM](docs/3d/README.md) | 261 | [検証と実装](docs/3d/experiments/README.md) | [版別](docs/3d/characters/README.md) |
 | [2D・3D共通](docs/common/README.md) | 28 | [検証と実装](docs/common/experiments/README.md) | 分野横断 |
 
-研究・実装記録 591 件のうち、実測結果または検証済みの分類で結果本文があるものは 320 件。数値は 716 項目。キャラクター 16 件、優先課題 22 件。
+研究・実装記録 592 件のうち、実測結果または検証済みの分類で結果本文があるものは 321 件。数値は 720 項目。キャラクター 16 件、優先課題 22 件。
 
-出典 1249 件（公開 154 件、名称・要約のみ 1095 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
+出典 1250 件（公開 154 件、名称・要約のみ 1096 件）。未収集台帳 72 件は別。手引き 16 件は出典と重複するので加算しない。
 
 [収集範囲・件数の定義](docs/INVENTORY.md) · [手引き](docs/MANUALS.md) · [参考資料](docs/REFERENCES.md) · [定期調査](docs/research/INDEX.md) · [旧結論と再試験](archive/README.md) · [JSONの使い方](data/README.md)
 
@@ -37,7 +37,7 @@
 | マルベリ | 記録なし | common・live2d | 9 | [PSD-AUDIT-H4MASK](docs/common/experiments/PSD-AUDIT-H4MASK.md)、[L2-MUL-E03](docs/live2d/experiments/L2-MUL-E03.md) |
 | マドカ | 記録なし | live2d | 1 | [L2-MAD-PSD](docs/live2d/experiments/L2-MAD-PSD.md) |
 | シュユ | 記録なし | common・live2d | 16 | [COM-FACE](docs/common/experiments/COM-FACE.md)、[L2-SHU-S01](docs/live2d/experiments/L2-SHU-S01.md) |
-| ツツジ | 記録なし | 3d・common | 118 | [3D-TSU-VRM-91](docs/3d/experiments/3D-TSU-VRM-91.md)、[X-ANGLE](docs/common/experiments/X-ANGLE.md) |
+| ツツジ | 記録なし | 3d・common | 119 | [3D-TSU-VRM-91](docs/3d/experiments/3D-TSU-VRM-91.md)、[X-ANGLE](docs/common/experiments/X-ANGLE.md) |
 | マジカル☆コスモ シブキ | シブキ、紫福（シブキ） | 3d | 10 | [3D-SHIBUKI-BASE](docs/3d/experiments/3D-SHIBUKI-BASE.md) |
 | Pulque | プルケ | 3d | 8 | [3D-PULQUE-0](docs/3d/experiments/3D-PULQUE-0.md) |
 | プルエカ | 金髪の天使（制作時の仮称） | 3d | 14 | [PUR-00](docs/3d/experiments/PUR-00.md) |
